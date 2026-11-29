@@ -1,3 +1,8 @@
+## 1.0.173
+
+- Telefonens Bil-vy loggar nu vad den visar, så att det går att se i efterhand varför den inte följde bilen. Loggen säger när vyn kommer fram och när den lämnas (med antal hämtningar, misslyckade hämtningar och kartflyttar), vad vyn visar (bilen just nu, senast kända position, reseloggen, reservbrevlådan eller okänd position), varför den inte är live (positionsdelningen av, positionen för gammal, Home Assistant svarade inte eller inga koordinater) och när kartan slutar eller börjar följa bilen, till exempel när någon drar i kartan. Bara slutna koder och positionens ålder i sekunder loggas, aldrig koordinater.
+- Tilläggets funktioner är oförändrade; sista versionsnumret samordnar klientreleasen 173.
+
 ## 1.0.172
 
 - Telefonens och klockans loggar skickas nu direkt när Home Assistant fungerar igen efter ett avbrott. Tidigare kunde loggarna vänta upp till fem timmar, eftersom väntetiden mellan försöken växer under ett långt avbrott. Nu skickar telefonen så fort Home Assistant svarar på något av appens vanliga anrop, och en kö som stått still försöker igen inom en kvart på telefonen och inom en timme på klockan. Den extra omstarten sker högst var femte minut.
