@@ -1,3 +1,8 @@
+## 1.0.174
+
+- Statusjobbet körs var fjärde sekund och loggade start och klart varje gång, cirka 43 000 poster per dygn i Dagskoll Logg. Nu loggas det bara när det misslyckas eller tar mer än en sekund. Övriga jobb loggar som förut.
+- Hör ihop med Dagskoll Logg 0.3.7, som slutar spara Home Assistants rutinuppdateringar och gallrar vanliga poster före telefonens, klockans och bilens. Appen i telefonen och klockan är oförändrad.
+
 ## 1.0.173
 
 - Telefonens Bil-vy loggar nu vad den visar, så att det går att se i efterhand varför den inte följde bilen. Loggen säger när vyn kommer fram och när den lämnas (med antal hämtningar, misslyckade hämtningar och kartflyttar), vad vyn visar (bilen just nu, senast kända position, reseloggen, reservbrevlådan eller okänd position), varför den inte är live (positionsdelningen av, positionen för gammal, Home Assistant svarade inte eller inga koordinater) och när kartan slutar eller börjar följa bilen, till exempel när någon drar i kartan. Bara slutna koder och positionens ålder i sekunder loggas, aldrig koordinater.
