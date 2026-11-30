@@ -1,5 +1,5 @@
 name: Dagskoll Logg
-version: "0.3.6"
+version: "0.3.7"
 slug: dagskoll_logs
 description: Samlad lokal driftlogg för Dagskoll, Home Assistant och nätverket
 url: https://github.com/tobbelta/delinhub
@@ -29,6 +29,10 @@ options:
   retention_days: 30
   max_db_mb: 2048
   max_rows: 2000000
+  keep_sources:
+    - phone
+    - wear
+    - bilstereo
   ingest_tokens: []
   viewer_token: ""
   admin_token: ""
@@ -41,6 +45,8 @@ schema:
   retention_days: int(1,365)
   max_db_mb: int(32,8192)
   max_rows: int(1000,5000000)
+  keep_sources:
+    - match(^[a-zA-Z0-9][a-zA-Z0-9._-]{0,63}$)
   ingest_tokens:
     - source: match(^[a-zA-Z0-9][a-zA-Z0-9._-]{0,63}$)
       token: password

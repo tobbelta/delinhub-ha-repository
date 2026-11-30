@@ -1,3 +1,11 @@
+## 0.3.7
+
+- Loggen räckte bara 4,5 dagar: cirka 480 000 poster kom in per dygn och radgränsen på 2 miljoner gallrade de äldsta oavsett källa, så telefonens och bilens loggar trycktes ut av Home Assistants rutinuppdateringar.
+- Rutinmässiga uppdateringar från Home Assistant (sensorvärden och ändrade attribut, cirka 150 000 per dygn) sparas inte längre som egna poster. De räknas per domän i `ha.state_updates` en gång i timmen. Otillgänglighet, nya och borttagna enheter, ändrade lägen för annat än sensorer, automationer och tjänsteanrop sparas som förut.
+- En tyst loggström som öppnas igen efter vilan uppdaterar bara källans status (cirka 60 000 poster per dygn färre). Övergångar till och från fel sparas som förut.
+- Gallringen har två nivåer: vanliga poster tas bort först. Varningar, fel och allt från `keep_sources` (normalt telefon, klocka och bil) tas bara bort när inga vanliga poster finns kvar eller efter `retention_days`. Status visar `retained_kept_from` och `retained_routine_from`.
+- Redan sparade poster märks om i omgångar om 50 000 per minut efter uppdateringen. Inga poster tas bort av uppdateringen själv.
+
 ## 0.3.6
 
 - Ökar väntetiden vid upprepade insamlingsfel från 15 sekunder till högst 15 minuter. Varje försök behåller sin felpost, antal misslyckade försök och nästa väntetid; återhämtning återställer väntetiden för just den källan.

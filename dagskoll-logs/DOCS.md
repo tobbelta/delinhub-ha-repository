@@ -75,6 +75,14 @@ att övervaka. Telefonens, klockans och webbklientens mottagningstid bevaras
 vid loggtjänstens omstart. Strömmande SSH-/HA-källor har separat
 anslutningsstatus och kan visas som återanslutande eller frånkopplade.
 
+Från 0.3.7 sparas inte rutinmässiga uppdateringar från Home Assistant som egna
+poster: sensorvärden och ändrade attribut utan att något blivit otillgängligt,
+tillkommit eller försvunnit. De räknas i stället i `ha.state_updates` en gång
+i timmen per domän. Ändrade lägen för annat än sensorer, otillgänglighet,
+automationer, tjänsteanrop och alla andra händelsetyper sparas som förut.
+En tyst loggström som öppnas igen efter vilan uppdaterar bara källans status;
+övergångar till och från fel sparas som poster.
+
 ## Inställningar
 
 - `retention_days`: 1–365 dagar, normalt 30. Gallring utgår från när tjänsten
@@ -86,6 +94,13 @@ anslutningsstatus och kan visas som återanslutande eller frånkopplade.
   som en lyckad leverans.
 - `max_rows`: högst 2 000 000 sparade poster normalt. Den första uppnådda
   gränsen (ålder, antal eller storlek) gallrar de äldsta mottagna posterna.
+  Från 0.3.7 gallras vanliga poster först. Varningar, fel och poster från
+  källorna i `keep_sources` tas bara bort när inga vanliga poster finns kvar,
+  eller när de passerat `retention_days`. Status visar hur långt bak varje
+  nivå räcker (`retained_kept_from`, `retained_routine_from`).
+- `keep_sources`: källor vars alla poster sparas längst, normalt `phone`,
+  `wear` och `bilstereo`. Tjänstens egen granskningslogg ingår alltid.
+  Efter en ändring märks redan sparade poster om, 50 000 per minut.
 - `ingest_tokens`: lista med `source` och `token`. Använd en slumpnyckel på
   minst 32 tecken för varje källa. Kortare än 24 tecken avvisas. Nyckeln ger
   bara skrivrätt för sin egen källa. Samma nyckel ska inte återanvändas.
