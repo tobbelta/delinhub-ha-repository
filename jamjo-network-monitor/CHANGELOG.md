@@ -1,3 +1,9 @@
+## 1.0.175
+
+- Telefonens Bil-vy (Tobias 2 december: "välja en historisk resa och då finns det en play knapp som visar resan"): nytt avsnitt Resor. Välj en dag med körning bland de senaste dagarna, eller äldre dagar i en kalender, så listas dagens resor med tid, sträcka och ett namn som "Hem → Örebro" eller "Runda från Hem". Namnen kommer från Home Assistants zoner och telefonens adressuppslag (ort eller gata). Resorna delas där bilen stått stilla mer än tio minuter, som Bilväljarens körtid per dag. En vald resa spelas upp på kartan med play/paus, ett reglage för att spola, hastighet 30–300× och Följ bilen/Hela resan; klockslag och fart visas medan den spelas.
+- Både uppspelningen och livekartan kan visas i helskärm; systemfälten döljs och skärmen hålls tänd. Tidsresan med reglaget finns kvar under resorna.
+- Loggen säger när en dags resor hämtas (`car_view.trips` med antal), när en resa öppnas eller spelas (`car_view.player`) och när helskärm öppnas eller stängs (`car_view.fullscreen`). Aldrig platser, namn eller koordinater. Tilläggets funktioner är oförändrade; sista versionsnumret samordnar klientreleasen 175. Klockan är oförändrad.
+
 ## 1.0.174
 
 - Statusjobbet körs var fjärde sekund och loggade start och klart varje gång, cirka 43 000 poster per dygn i Dagskoll Logg. Nu loggas det bara när det misslyckas eller tar mer än en sekund. Övriga jobb loggar som förut.
