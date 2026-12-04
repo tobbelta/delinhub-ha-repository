@@ -1,3 +1,9 @@
+## 1.0.176
+
+- Önskemål 4 december: "visar när det är längskidor eller skidskytte i världscupen, VM eller OS … visa svensk tid". Ett nytt jobb läser loppen ur två officiella kalendrar: FIS för längdskidor (världscupen med Tour de Ski, VM och OS) och IBU för skidskytte (världscupen, VM och OS). Det publicerar `sensor.jamjo_vintersport` med loppen för de närmaste två veckorna, startider i UTC och säsongens kommande tävlingsorter. Jobbet körs var trettionde minut och var femte minut kring skidskyttelopp. Om en källa inte svarar behålls det senast lästa schemat och märks som gammalt.
+- Telefonen: översikten har ett nytt kort, Längd och skidskytte, och samma schema visas i sin helhet under Matcher. Loppen grupperas per dag (Idag, Imorgon, Lör 5 dec) med starttid i svensk tid, oavsett var telefonen är. Kortet visar även gren, ort och märkning för VM, OS och Tour de Ski, och därunder kommande tävlingar. Ett pågående skidskyttelopp visas som Pågår. Kortet kan flyttas eller döljas under Anpassa översikten, som övriga kort.
+- Home Assistant: dashboarden Dagskoll har en ny vy, Vintersport, med samma schema, och Uppdrag har knappen "Längd och skidskytte – kör igen". Klockan är oförändrad.
+
 ## 1.0.175
 
 - Telefonens Bil-vy (Tobias 2 december: "välja en historisk resa och då finns det en play knapp som visar resan"): nytt avsnitt Resor. Välj en dag med körning bland de senaste dagarna, eller äldre dagar i en kalender, så listas dagens resor med tid, sträcka och ett namn som "Hem → Örebro" eller "Runda från Hem". Namnen kommer från Home Assistants zoner och telefonens adressuppslag (ort eller gata). Resorna delas där bilen stått stilla mer än tio minuter, som Bilväljarens körtid per dag. En vald resa spelas upp på kartan med play/paus, ett reglage för att spola, hastighet 30–300× och Följ bilen/Hela resan; klockslag och fart visas medan den spelas.

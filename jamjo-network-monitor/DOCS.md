@@ -119,6 +119,28 @@ Prognoserna publiceras som `sensor.vader_stugan`, `sensor.vader_nygatan` och
 `sensor.vader_tobias_telefon`. Senaste giltiga prognos behålls och märks som
 gammal vid ett tillfälligt källfel.
 
+## Längd och skidskytte
+
+Jobbet Längd och skidskytte läser loppen i världscupen, VM och OS från två
+officiella kalendrar. Längdskidorna kommer från FIS iCalendar-flöden per säsong.
+Världscupen omfattar där även Tour de Ski. Skidskyttet kommer från IBU:s
+kalendersida på biathlonworld.com. IBU:s resultat-API kräver inloggning och
+används inte. FIS läses högst var trettionde minut. IBU läses vid varje körning.
+Jobbet körs var trettionde minut, och var femte minut när ett skidskyttelopp
+närmar sig eller pågår.
+
+Resultatet publiceras som `sensor.jamjo_vintersport`. Tillståndet är nästa lopp
+i klartext. Attributen innehåller:
+
+- `races`: loppen från tolv timmar bakåt till fjorton dagar framåt, med start i
+  UTC och svensk kalenderdag.
+- `events`: säsongens återstående tävlingsorter.
+- `sources`: status per källa.
+
+Telefonens kort och dashboardvyn Vintersport visar alla tider i svensk tid. Vid
+ett källfel behålls det senast lästa schemat i `/data/winter_sports_state.json`
+i upp till tre dagar och märks som gammalt.
+
 ## Journalhistorik
 
 Journalexporten från 1177 behandlas lokalt med `scripts/import_1177_journal.py`.
