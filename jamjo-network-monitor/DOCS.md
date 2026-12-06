@@ -133,7 +133,9 @@ Resultatet publiceras som `sensor.jamjo_vintersport`. Tillståndet är nästa lo
 i klartext. Attributen innehåller:
 
 - `races`: loppen från tolv timmar bakåt till fjorton dagar framåt, med start i
-  UTC och svensk kalenderdag.
+  UTC och svensk kalenderdag. Ett skidskyttelopp får status `live` först när IBU
+  har startat det. IBU märker nästa lopp som live redan en timme före start, och
+  ett lopp räknas aldrig som pågående före sin starttid.
 - `events`: säsongens återstående tävlingsorter.
 - `sources`: status per källa.
 

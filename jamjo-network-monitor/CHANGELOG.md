@@ -1,3 +1,7 @@
+## 1.0.177
+
+- Önskemål 4 december: "skidskyte verkar få fel tider". IBU märker nästa skidskyttelopp som live ungefär en timme före start, medan loppet ännu står som "Coming up". Tillägget tolkade det som att loppet pågick. Telefonen och dashboarden visade därför Pågår i stället för starttiden, till exempel för herrsprinten i Hochfilzen, som startar 14.15 svensk tid. Nu räknas ett lopp som pågående först när IBU har startat det, och aldrig före sin starttid. Själva starttiderna var rätt: IBU anger dem i UTC och de visas i svensk tid. Telefonen och klockan visar det tillägget skickar och är oförändrade.
+
 ## 1.0.176
 
 - Önskemål 4 december: "visar när det är längskidor eller skidskytte i världscupen, VM eller OS … visa svensk tid". Ett nytt jobb läser loppen ur två officiella kalendrar: FIS för längdskidor (världscupen med Tour de Ski, VM och OS) och IBU för skidskytte (världscupen, VM och OS). Det publicerar `sensor.jamjo_vintersport` med loppen för de närmaste två veckorna, startider i UTC och säsongens kommande tävlingsorter. Jobbet körs var trettionde minut och var femte minut kring skidskyttelopp. Om en källa inte svarar behålls det senast lästa schemat och märks som gammalt.
