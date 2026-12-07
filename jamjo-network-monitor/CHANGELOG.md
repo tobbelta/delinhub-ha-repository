@@ -1,3 +1,14 @@
+## 1.0.178
+
+- Telefonens meny (Tobias 7 december: "Bilsida A + Meny 1"): fem flikar, Idag · Bil · Hemma · Hälsa · Mer. Hemma samlar Stugan, Nygatan och Besök. Mer samlar Sport, Pengar och en ny Kalender.
+- Bil: kartan ligger överst, kant till kant, och texten "Parkerad vid …" med tiden sedan står i en ruta ovanpå. På kartan finns knapparna Tidsresa och Kartor. Under kartan visas Idag, Veckan och månaden, staplar för de senaste sju dagarna i stället för dagchipsen, och resorna med stoppen emellan ("Stod vid … · 39 min"). Stereon och Fjärrstart/wifi ligger i ett eget kort.
+- Idag har tre nya kort: Bilen (med karta när bilen kör), Läget nu (sex rutor med varningar först) och Kommande. Kommande blandar telefonens kalender, matcher, skidlopp och fondaffärer som väntar. Befintliga installationer får korten efter Blodsocker, och de kort som ersätts döljs en gång. De går att slå på igen under Anpassa.
+- Telefonens kalender läses direkt på telefonen efter att man tillåtit det. Man väljer vilka kalendrar som ska synas i Kalender-vyn. Titlar och platser loggas aldrig och lämnar inte telefonen.
+- Målservice i Now Bar: en pågående match visas som ett eget kort bredvid blodsockret, med ställningen som chip. Det kan stängas av under Now Bar-inställningarna. Stänger man kortet döljs bara den matchen.
+- Sport visar dagar med tider och filter per sport. Hälsa har flikarna Diabetes, Journal och DNA och en karta över de senaste 14 dagarna.
+- Klockan vaken och Klockans batteri flyttade från Idag till Systemkontroll. Poddsidan är borttagen.
+- Tilläggets funktioner är oförändrade; sista versionsnumret samordnar klientreleasen 178. Klockan är oförändrad.
+
 ## 1.0.177
 
 - Önskemål 4 december: "skidskyte verkar få fel tider". IBU märker nästa skidskyttelopp som live ungefär en timme före start, medan loppet ännu står som "Coming up". Tillägget tolkade det som att loppet pågick. Telefonen och dashboarden visade därför Pågår i stället för starttiden, till exempel för herrsprinten i Hochfilzen, som startar 14.15 svensk tid. Nu räknas ett lopp som pågående först när IBU har startat det, och aldrig före sin starttid. Själva starttiderna var rätt: IBU anger dem i UTC och de visas i svensk tid. Telefonen och klockan visar det tillägget skickar och är oförändrade.
