@@ -1,3 +1,13 @@
+## 1.0.179
+
+- Platser och zoner (Tobias 7 december: "definiera zoner … med hjälp av en karta"): under Bil finns en ny rad, Platser. Där visas Home Assistants zoner och ställen där bilen ofta står men som ingen zon täcker, på en karta och i en lista. Ett ställe föreslås när bilen stått där minst tio minuter på minst tre olika dagar under de senaste 30 dagarna.
+- Namnge: man ser stoppen på kartan, väljer ett namnförslag eller skriver ett eget, ställer storleken med ett reglage (50–500 m) och sparar platsen som en zon i Home Assistant. "Inte nu" frågar igen om en vecka, "Fråga aldrig" tar bort förslaget. Egna zoner går att byta namn på, ändra storlek på eller ta bort. Zoner från konfigurationsfilen och Hem visas som låsta.
+- I resorna får ett stopp på en föreslagen plats en egen rad med knappen Namnge.
+- Notisen "Ny plats för bilen?" kommer högst en gång om dagen, mellan 08 och 21, när bilen stått 10 minuter till 3 timmar på en föreslagen plats. Namnet kan skrivas direkt i notisen och sparas då med den föreslagna storleken. Notisen har en egen kanal, Platsfrågor, som går att stänga av.
+- Bil: rutan över kartan (Tobias 7 december: "tar upp för stor plats, nästan en tredjedel av kartan") är nu en etikett på en rad (Tobias: "Ja, en rad"): ett grönt P och sedan "Hem · i går 16:51 · 21 h 3 min". Den är bara så bred som texten. Ett långt platsnamn eller större text kan ge en andra rad i stället för att tiden försvinner, men etiketten tar aldrig mer än en fjärdedel av kartan.
+- Att skapa, ändra och ta bort zoner kräver att appens konto i Home Assistant är administratör. Annars visas ett felmeddelande. Gatunamn, koordinater och namn loggas aldrig.
+- Tilläggets funktioner är oförändrade; sista versionsnumret samordnar klientreleasen 179. Klockan är oförändrad.
+
 ## 1.0.178
 
 - Telefonens meny (Tobias 7 december: "Bilsida A + Meny 1"): fem flikar, Idag · Bil · Hemma · Hälsa · Mer. Hemma samlar Stugan, Nygatan och Besök. Mer samlar Sport, Pengar och en ny Kalender.
