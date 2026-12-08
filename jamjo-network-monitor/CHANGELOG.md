@@ -1,3 +1,8 @@
+## 1.0.181
+
+- Nattens ljud (Tobias 8 december: "ta bort natten ljud från blodsocker på översikten", sedan "jag behöver inte ha nattens ljud där alls bättre under inställningar"): raden Nattens ljud, med Spelas nu, står inte längre under blodsockret på Idag och inte heller i nattläget. Den finns nu under Inställningar → Utseende och vardag → Nattens ljud, direkt efter Nattvy. Där finns samma val som förut: Pausa när jag somnar, prova pausen och ljudhistoriken. Stäng går tillbaka till Inställningar. Nattlägets "Spelas nu" mitt på skärmen är kvar.
+- Tilläggets funktioner är oförändrade; sista versionsnumret samordnar klientreleasen 181. Klockan är oförändrad.
+
 ## 1.0.180
 
 - Idag: blodsockerrutan (Tobias 8 december: "onödigt stor") är nu en rad (Tobias: "Bygg B, en rad"). Värdet och pilen står till vänster, och bredvid står trenden och "mmol/L · 09:37 · 2 min sedan". Rutan är ungefär 60–75 dp hög i stället för cirka 225 dp, ungefär en fjärdedel av förut. Värdet är fortfarande den största siffran på sidan.
