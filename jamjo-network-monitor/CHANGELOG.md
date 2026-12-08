@@ -1,3 +1,10 @@
+## 1.0.180
+
+- Idag: blodsockerrutan (Tobias 8 december: "onödigt stor") är nu en rad (Tobias: "Bygg B, en rad"). Värdet och pilen står till vänster, och bredvid står trenden och "mmol/L · 09:37 · 2 min sedan". Rutan är ungefär 60–75 dp hög i stället för cirka 225 dp, ungefär en fjärdedel av förut. Värdet är fortfarande den största siffran på sidan.
+- Ett värde som är 12 minuter eller äldre visar "Värdet är 15 min gammalt" i orange i stället för trenden, och efter 20 minuter "Ingen aktuell data". Kanten och värdet blir orange som förut. En tid från notisen står som "notis 09:37". Rubriken BLODSOCKER syns inte längre, men skärmläsaren säger "Blodsocker" först.
+- Med stor text på en smal telefon hamnar raderna under värdet. Tidsraden bryts bara efter en mittpunkt, aldrig inne i "2 min sedan".
+- Tilläggets funktioner är oförändrade; sista versionsnumret samordnar klientreleasen 180. Klockan är oförändrad.
+
 ## 1.0.179
 
 - Platser och zoner (Tobias 7 december: "definiera zoner … med hjälp av en karta"): under Bil finns en ny rad, Platser. Där visas Home Assistants zoner och ställen där bilen ofta står men som ingen zon täcker, på en karta och i en lista. Ett ställe föreslås när bilen stått där minst tio minuter på minst tre olika dagar under de senaste 30 dagarna.
