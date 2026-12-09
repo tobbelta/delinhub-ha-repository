@@ -1,3 +1,9 @@
+## 1.0.184
+
+- Allt på (Tobias 9 december: "skulle vilja en Allt på oxå"): belysningskorten på Nygatan och i Jämjö har två lika breda knappar, Allt på och Allt av. Båda frågar först och räknar upp lamporna. Bara lampor som svarar och inte redan står i det läget räknas med, och Leos rum påverkas aldrig.
+- Kortare kort (Tobias: "i första läget räcker planritningen", "allt på allt av kan visas hela tiden"): kortet visar rubriken, Allt på/Allt av och bilden. Fler val fäller ut tipsraden och rutorna per lampa.
+- Tilläggets funktioner är oförändrade; sista versionsnumret samordnar klientreleasen 184. Klockan är oförändrad.
+
 ## 1.0.183
 
 - Belysningskortet (Tobias 9 december: "varför gjorde du denna delen svart?"): kortet är nu ljust som appens andra kort, med vit bakgrund, grön "Allt av" och ljusa rutor. Bara själva kvällsbilden är mörk.
