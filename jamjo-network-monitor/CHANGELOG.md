@@ -1,3 +1,9 @@
+## 1.0.185
+
+- Bilen rör sig (Tobias 9 december: "jag vill att telefon appen notifierar när bilen börjar flytta sig"): telefonens bakgrundstjänst läser bilens position i Home Assistant en gång i minuten. När bilen har flyttat sig minst 250 m från där den stod kommer en vanlig mobilnotis, "Bilen började röra sig kl. 14:32 från Hem.", en gång per resa. Resan räknas som slut när stereon slutar rapportera eller bilen står still i 15 minuter. Att bara starta motorn ger ingen notis, och en gammal rapport ger ingen notis i efterhand. Notisen har en egen kanal, Bilen rör sig, och öppnar fliken Bil. Koordinater och gatunamn stannar på telefonen.
+- Borttaget (Tobias: "ta bort stereo och fjärrstart och wifi länkarna och även sidorna"): raderna Stereon och Fjärrstart och wifi under Bil, sidorna för bilstereon och fjärrstarten, valet Bilstereo i Inställningar, kortet Bilstereo på startsidan och knappen Öppna Bilstereo i Hjälp och prov. Blodsockret till stereon skickas som förut; stereon går inte längre att koppla om från appen.
+- Tilläggets funktioner är oförändrade; sista versionsnumret samordnar klientreleasen 185. Klockan är oförändrad.
+
 ## 1.0.184
 
 - Allt på (Tobias 9 december: "skulle vilja en Allt på oxå"): belysningskorten på Nygatan och i Jämjö har två lika breda knappar, Allt på och Allt av. Båda frågar först och räknar upp lamporna. Bara lampor som svarar och inte redan står i det läget räknas med, och Leos rum påverkas aldrig.
