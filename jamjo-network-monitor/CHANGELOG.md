@@ -1,3 +1,9 @@
+## 1.0.183
+
+- Belysningskortet (Tobias 9 december: "varför gjorde du denna delen svart?"): kortet är nu ljust som appens andra kort, med vit bakgrund, grön "Allt av" och ljusa rutor. Bara själva kvällsbilden är mörk.
+- Utebelysning i Jämjö (Tobias: "du la inte ut den för jämjö (stugan)"): kortet Utebelysning står först på Jämjö-fliken, med samma bild och sken som HA-sidan "Ute i Jämjö". Det har fyra lampor: Altanlampa, Altanslinga, Farstukvist och Groventré. Ett tryck tänder eller släcker, och håller man in kan man dimra. "Allt av" frågar först och släcker alla fyra.
+- Tilläggets funktioner är oförändrade; sista versionsnumret samordnar klientreleasen 183. Klockan är oförändrad.
+
 ## 1.0.182
 
 - Belysning på Nygatan (Tobias 9 december: "lägg till belysningssidan med planritning som vi byggt i HA även i telefonappen, anpassad för en mindre skärm"): kortet Belysning står först på Nygatan-fliken. Det visar samma planritning och sken som HA-sidan. Ett tryck tänder eller släcker lampan närmast fingret, och håller man in öppnas ljusstyrka och varmt–kallt. Offline-lampor har röd ring. Leos rum visas men går inte att styra. Under planen finns stora rutor per rum. "Allt av" frågar först och släcker de 12 lamporna utanför Leos rum. Telefonen läser lamporna från HA var 15:e sekund medan fliken är öppen.
