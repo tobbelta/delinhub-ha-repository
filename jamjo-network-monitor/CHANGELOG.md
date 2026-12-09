@@ -1,3 +1,8 @@
+## 1.0.182
+
+- Belysning på Nygatan (Tobias 9 december: "lägg till belysningssidan med planritning som vi byggt i HA även i telefonappen, anpassad för en mindre skärm"): kortet Belysning står först på Nygatan-fliken. Det visar samma planritning och sken som HA-sidan. Ett tryck tänder eller släcker lampan närmast fingret, och håller man in öppnas ljusstyrka och varmt–kallt. Offline-lampor har röd ring. Leos rum visas men går inte att styra. Under planen finns stora rutor per rum. "Allt av" frågar först och släcker de 12 lamporna utanför Leos rum. Telefonen läser lamporna från HA var 15:e sekund medan fliken är öppen.
+- Tilläggets funktioner är oförändrade; sista versionsnumret samordnar klientreleasen 182. Klockan är oförändrad.
+
 ## 1.0.181
 
 - Nattens ljud (Tobias 8 december: "ta bort natten ljud från blodsocker på översikten", sedan "jag behöver inte ha nattens ljud där alls bättre under inställningar"): raden Nattens ljud, med Spelas nu, står inte längre under blodsockret på Idag och inte heller i nattläget. Den finns nu under Inställningar → Utseende och vardag → Nattens ljud, direkt efter Nattvy. Där finns samma val som förut: Pausa när jag somnar, prova pausen och ljudhistoriken. Stäng går tillbaka till Inställningar. Nattlägets "Spelas nu" mitt på skärmen är kvar.
