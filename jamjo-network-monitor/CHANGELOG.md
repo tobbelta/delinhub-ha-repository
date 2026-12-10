@@ -1,3 +1,11 @@
+## 1.0.187
+
+- Kanal på Sport-sidan (Tobias 10 december: "på sport sidan i telefon appen så står inte vilken tv kanal som visar det"): matcher och lopp på Sport-sidan visar kanalen på en egen rad med en tv-ikon, till exempel "TV4 Hockey" eller "SVT2". Det gäller även en pågående match. TalkBack läser "Sänds i TV4 Hockey".
+- Hela veckan: ett nytt jobb i tillägget, Sport på TV kommande, läser var tredje timme tvmatchen.nu:s sidor för Hockeyallsvenskan, Allsvenskan och världscuperna i skidskytte och längd. Det publicerar de kommande åtta dygnen som `sensor.jamjo_sport_pa_tv_kommande`. Tidigare visste telefonen bara dagens kanaler.
+- Bekräftad tid: en match som SVT Text bara ger dag och klockslag för, som en landskamp, får sin starttid när tv-tablån har samma lag samma dag och klockslag. Den flyttar då från "Tid ej bekräftad" till sin dag och syns på Sport idag med kanalen.
+- Lopp utan klass i tv-titeln, som "Teamsprint, Fristil - Kval", får kanalen för både damer och herrar. Ordet "Hockey" i ett lagnamn räknas inte längre som en del av namnet, så "Modo Hockey" och "MoDo" är samma lag.
+- Klockan är oförändrad.
+
 ## 1.0.186
 
 - Hälsa (Tobias 10 december: "widgeten på översikten som visar blodsocker även ska visa antal steg (widgeten kan döpas om)"): blodsockerkortet på Idag heter Hälsa och visar dagens steg till höger om värdet. Raden under värdet säger tid och ålder; "mmol/L" fick ge plats åt stegen. Med stor text står stegen på en egen rad.

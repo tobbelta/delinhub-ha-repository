@@ -156,11 +156,26 @@ bakåt till ett och ett halvt dygn framåt, med start i UTC, lagen eller loppets
 namn, serien och kanalerna i ordning. Tv-kanalen kommer före strömningstjänsten.
 Spelbolag och tv-distributörer som sidan listar bland kanalerna tas bort.
 
-Telefonens kort Sport idag på Idag visar en kanal bara när sändningen börjar
-nästan samtidigt och gäller samma två lag, eller samma gren, klass och disciplin.
-Passar flera sändningar med olika kanaler visas ingen kanal. Vid ett källfel
-ligger det senast lästa schemat kvar i Home Assistant, och telefonen behåller
-sin senaste kopia när Home Assistant inte svarar.
+Startsidan täcker bara dagens sport. Därför läser jobbet Sport på TV kommande
+var tredje timme liga-sidorna för serierna som Sport-sidan följer:
+Hockeyallsvenskan, Allsvenskan, skidskyttets världscup och längdåkningens
+världscup. Det ger de kommande åtta dygnen som `sensor.jamjo_sport_pa_tv_kommande`,
+i samma form. Går en liga-sida inte att läsa blir statusen `delvis` och sidan
+står i `failed_pages`. Går ingen att läsa ligger det senaste schemat kvar.
+Båda sensorerna hålls under Home Assistants gräns på 16 kB; de sändningar som
+ligger längst fram får ge plats först.
+
+Telefonen slår ihop de två sensorerna. Kortet Sport idag på Idag och raderna på
+Sport-sidan visar en kanal bara när sändningen börjar nästan samtidigt och
+gäller samma två lag, eller samma gren, klass och disciplin. En sändning utan
+klass i titeln, som "Teamsprint, Fristil - Kval", gäller båda klasserna. En
+pågående match får kanalen från en sändning med samma lag som började de senaste
+fyra timmarna. En match som källan bara ger dag och klockslag för, som SVT Texts
+landskamper, bekräftas av en sändning med samma lag samma dag och klockslag: den
+får då sin starttid och flyttar från "Tid ej bekräftad" till sin dag. Passar
+flera sändningar med olika kanaler visas ingen kanal. Vid ett källfel ligger det
+senast lästa schemat kvar i Home Assistant, och telefonen behåller sin senaste
+kopia när Home Assistant inte svarar.
 
 ## Journalhistorik
 
