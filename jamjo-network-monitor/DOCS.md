@@ -143,6 +143,25 @@ Telefonens kort och dashboardvyn Vintersport visar alla tider i svensk tid. Vid
 ett källfel behålls det senast lästa schemat i `/data/winter_sports_state.json`
 i upp till tre dagar och märks som gammalt.
 
+## Sport på TV
+
+Jobbet Sport på TV läser en gång i timmen vilka matcher och lopp som sänds i
+svensk tv och strömningstjänster, från startsidan på tvmatchen.nu. Sidans
+programdata ligger i själva sidan, så inget API anropas. Det körs bara när
+Längd och skidskytte är påslaget.
+
+Resultatet publiceras som `sensor.jamjo_sport_pa_tv`. Tillståndet är antalet
+sändningar. Attributet `broadcasts` innehåller sändningarna från tolv timmar
+bakåt till ett och ett halvt dygn framåt, med start i UTC, lagen eller loppets
+namn, serien och kanalerna i ordning. Tv-kanalen kommer före strömningstjänsten.
+Spelbolag och tv-distributörer som sidan listar bland kanalerna tas bort.
+
+Telefonens kort Sport idag på Idag visar en kanal bara när sändningen börjar
+nästan samtidigt och gäller samma två lag, eller samma gren, klass och disciplin.
+Passar flera sändningar med olika kanaler visas ingen kanal. Vid ett källfel
+ligger det senast lästa schemat kvar i Home Assistant, och telefonen behåller
+sin senaste kopia när Home Assistant inte svarar.
+
 ## Journalhistorik
 
 Journalexporten från 1177 behandlas lokalt med `scripts/import_1177_journal.py`.
