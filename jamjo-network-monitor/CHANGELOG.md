@@ -1,3 +1,17 @@
+## 1.0.190
+
+- När stereon bekräftar en parkering i Växjö kan telefonen också hämta villkoren från Home Assistant. Telefonen frågar alltid i den stad stereon har bekräftat, och en ändrad karta eller spärr i en stad påverkar inte den andra.
+
+## 1.0.189
+
+- När stereon bekräftar en parkering i Kalmar kan telefonen hämta villkoren från Home Assistant. Om kartunderlaget har ändrats eller villkoren har gått ut hänvisar appen till skyltningen på plats.
+- Telefonen, klockappen och urtavlan visar nu samma versionsnummer under Appversioner.
+
+## 1.0.188
+
+- Telefonens översikt visar parkeringskortet från Qashqai Auto vid en bekräftad parkering i Kalmar. Första gången bekräftar du din profil medan Android Auto är anslutet. Parkeringsinfo behöver vara aktiverat på stereon.
+- Fonder visar OMX Stockholm Benchmark Cap GI från Home Assistant med indexnivå, förändring från föregående stängning och noteringens tid.
+
 ## 1.0.187
 
 - Kanal på Sport-sidan (Tobias 10 december: "på sport sidan i telefon appen så står inte vilken tv kanal som visar det"): matcher och lopp på Sport-sidan visar kanalen på en egen rad med en tv-ikon, till exempel "TV4 Hockey" eller "SVT2". Det gäller även en pågående match. TalkBack läser "Sänds i TV4 Hockey".
