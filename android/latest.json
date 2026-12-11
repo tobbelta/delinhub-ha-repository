@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-10T16:48:17Z",
-  "sourceRevision": "4bdb7a85557bbf4ce5a964ab441548d0dd24b9f4",
+  "publishedAt": "2026-12-11T12:07:04Z",
+  "sourceRevision": "4383b393fe9c81799dbe2e5ce1db43521b869809",
   "phone": {
-    "versionCode": 10189,
-    "versionName": "1.1.10.189",
-    "downloadUrl": "https://github.com/tobbelta/delinhub-ha-repository/releases/download/android-48593694103-1/delinhub-phone.apk",
-    "sha256": "40b34813483e73e2943c525043dcf5e6230e2184987f42a52f1e48aed0cf3e88"
+    "versionCode": 10190,
+    "versionName": "1.1.10.190",
+    "downloadUrl": "https://github.com/tobbelta/delinhub-ha-repository/releases/download/android-48776625160-1/delinhub-phone.apk",
+    "sha256": "8aa9391b3eb2ad737ff6d1caca1a611fc249be7d94ace003262cd1fcc35f1b00"
   },
   "watch": {
-    "versionCode": 10189,
-    "versionName": "1.1.10.189",
-    "downloadUrl": "https://github.com/tobbelta/delinhub-ha-repository/releases/download/android-48593694103-1/delinhub-watch.apk",
-    "sha256": "666b359cb5c92a5c018fa80260a1b19687a77693b1cbc124de753388f914a831"
+    "versionCode": 10190,
+    "versionName": "1.1.10.190",
+    "downloadUrl": "https://github.com/tobbelta/delinhub-ha-repository/releases/download/android-48776625160-1/delinhub-watch.apk",
+    "sha256": "94fe97bf20ba19605c602b3a473ec322077186a50543d6d8d4395ca062f480b0"
   },
   "watchFace": {
-    "versionCode": 10189,
-    "versionName": "1.1.10.189",
-    "downloadUrl": "https://github.com/tobbelta/delinhub-ha-repository/releases/download/android-48593694103-1/delinhub-watchface.apk",
-    "sha256": "18d9150f3f77e9eb2a7fe29e4eb5d5491dfb25f078ed4f3d7284c586fde2b6e8"
+    "versionCode": 10190,
+    "versionName": "1.1.10.190",
+    "downloadUrl": "https://github.com/tobbelta/delinhub-ha-repository/releases/download/android-48776625160-1/delinhub-watchface.apk",
+    "sha256": "5e28f2918fbb78b9983f2805276f1e9ec9ab79a6c152bcc1830a56eb85cb9d56"
   }
 }
