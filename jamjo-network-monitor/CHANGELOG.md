@@ -1,3 +1,7 @@
+## 1.0.192
+
+- Dagskoll på telefonen visar en utfällbar notis med parkeringsuppgifterna. Om stereon slocknar direkt kan telefonen visa en möjlig parkering från Home Assistant. Vid osäkerhet hänvisar notisen till skylten. Notiskanalen heter Parkeringsinfo.
+
 ## 1.0.191
 
 - Dagskoll kan visa en möjlig parkeringszon från Home Assistant när stereon redan har stängts av. Knappen ”Jag har parkerat” finns på översikten. Vid osäker position behöver du kontrollera skylten. Kräver Bilväljarens integration 1.3.102 för den nya hämtningen.
