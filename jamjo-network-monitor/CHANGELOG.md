@@ -1,3 +1,9 @@
+## 1.0.193
+
+- Widget och urtavla tonar ned gamla uppgifter efter 12 minuter och tar bort värdet vid 20 minuter. Klockan jämför fördröjda uppgifter med sparad mättid även efter omstart. Pumpens synktid åldras löpande.
+- Telefonen följer upp parkeringsvillkoren efter frånkoppling och kan rätta notisen när nätet återkommer. Fondöversikten visar kursdagen.
+- Tillägget kan gå vidare om en leveransbekräftelse uteblir. Reservkontrollen visar när webbvägen svarar med ett fel. På Nygatan kan TV:n stoppas lokalt även om kanallistan inte går att hämta.
+
 ## 1.0.192
 
 - Dagskoll på telefonen visar en utfällbar notis med parkeringsuppgifterna. Om stereon slocknar direkt kan telefonen visa en möjlig parkering från Home Assistant. Vid osäkerhet hänvisar notisen till skylten. Notiskanalen heter Parkeringsinfo.
