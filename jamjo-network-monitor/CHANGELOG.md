@@ -1,3 +1,7 @@
+## 1.0.191
+
+- Dagskoll kan visa en möjlig parkeringszon från Home Assistant när stereon redan har stängts av. Knappen ”Jag har parkerat” finns på översikten. Vid osäker position behöver du kontrollera skylten. Kräver Bilväljarens integration 1.3.102 för den nya hämtningen.
+
 ## 1.0.190
 
 - När stereon bekräftar en parkering i Växjö kan telefonen också hämta villkoren från Home Assistant. Telefonen frågar alltid i den stad stereon har bekräftat, och en ändrad karta eller spärr i en stad påverkar inte den andra.
