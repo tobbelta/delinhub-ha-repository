@@ -1,3 +1,8 @@
+## 1.0.194
+
+- I Dagskoll på telefonen kan du trycka på **Jag har parkerat** även när bilen har stått parkerad längre än en halvtimme. Med Bilväljarens HA-integration 1.3.104 kan du se när bilen senast rapporterade sin position och vilken zon den kan ha stått i. Förläng parkeringen i betalappen. En ny manuell kontroll av en äldre position ger ingen ny notis.
+- Telefon, klockapp och urtavla får samma versionsnummer. Dagskolls HA-tillägg är funktionellt oförändrat.
+
 ## 1.0.193
 
 - Widget och urtavla tonar ned gamla uppgifter efter 12 minuter och tar bort värdet vid 20 minuter. Klockan jämför fördröjda uppgifter med sparad mättid även efter omstart. Pumpens synktid åldras löpande.
