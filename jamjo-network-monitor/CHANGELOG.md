@@ -1,3 +1,8 @@
+## 1.0.195
+
+- Telefonen hämtar nu listan över parkeringsstäder från Bilväljarens integration i Home Assistant. Jönköping och Huskvarna ingår från HA 1.3.106. Framtida städer med samma format kan läggas till i HA utan ny appversion. Telefonen sparar den senaste giltiga listan om nätet försvinner.
+- Telefon, klockapp och urtavla får samma versionsnummer. Dagskolls HA-tillägg är funktionellt oförändrat.
+
 ## 1.0.194
 
 - I Dagskoll på telefonen kan du trycka på **Jag har parkerat** även när bilen har stått parkerad längre än en halvtimme. Med Bilväljarens HA-integration 1.3.104 kan du se när bilen senast rapporterade sin position och vilken zon den kan ha stått i. Förläng parkeringen i betalappen. En ny manuell kontroll av en äldre position ger ingen ny notis.
