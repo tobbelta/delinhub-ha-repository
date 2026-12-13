@@ -1,3 +1,9 @@
+## 1.0.196
+
+- I Bil kan du visa eller dölja parkeringsytor på kartan. Tryck på en yta för att se villkoren. Telefonen kommer ihåg ditt val. Kartan kräver Bilväljarens integration 1.3.107 i Home Assistant.
+- Med **Jag har parkerat** kan du se den senaste kända zonen även om bilen stått still i flera dygn. En äldre position visas med ursprungligt datum och klockslag och ger ingen ny parkeringsnotis. Kontrollera alltid skyltningen och biljetten innan du förlänger.
+- Telefon, klockapp och urtavla får samma versionsnummer. Dagskolls HA-tillägg är funktionellt oförändrat.
+
 ## 1.0.195
 
 - Telefonen hämtar nu listan över parkeringsstäder från Bilväljarens integration i Home Assistant. Jönköping och Huskvarna ingår från HA 1.3.106. Framtida städer med samma format kan läggas till i HA utan ny appversion. Telefonen sparar den senaste giltiga listan om nätet försvinner.
