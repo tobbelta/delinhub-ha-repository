@@ -1,3 +1,8 @@
+## 1.0.197
+
+- Parkeringskartan i Bil visar nu även kantstenslinjer, där en stad anger parkering längs gatan som linjer i stället för ytor. Stockholm Södermalm syns som färgade streck i regelns färg. Grå streckade linjer är skyddade: läs skylten. Det går ännu inte att trycka på en linje för att se villkoren. Kräver Bilväljarens integration 1.3.120 i Home Assistant.
+- Telefon, klockapp och urtavla får samma versionsnummer. Dagskolls HA-tillägg är funktionellt oförändrat.
+
 ## 1.0.196
 
 - I Bil kan du visa eller dölja parkeringsytor på kartan. Tryck på en yta för att se villkoren. Telefonen kommer ihåg ditt val. Kartan kräver Bilväljarens integration 1.3.107 i Home Assistant.
