@@ -1,3 +1,8 @@
+## 1.0.198
+
+- Parkeringskartan i Bil loggar nu hur kartorna hämtas och ritas (antal städer, ytor och linjer, aldrig positioner), så att en karta som inte syns går att felsöka. Ett oväntat fel vid hämtningen raderar inte längre det som redan är ritat.
+- Telefon, klockapp och urtavla får samma versionsnummer. Dagskolls HA-tillägg är funktionellt oförändrat.
+
 ## 1.0.197
 
 - Parkeringskartan i Bil visar nu även kantstenslinjer, där en stad anger parkering längs gatan som linjer i stället för ytor. Stockholm Södermalm syns som färgade streck i regelns färg. Grå streckade linjer är skyddade: läs skylten. Det går ännu inte att trycka på en linje för att se villkoren. Kräver Bilväljarens integration 1.3.120 i Home Assistant.
