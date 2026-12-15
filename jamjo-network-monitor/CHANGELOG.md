@@ -1,3 +1,9 @@
+## 1.0.203
+
+- Med **Nära mig** kan telefonen hämta tips om utflykter, evenemang, matställen, butiker och mackar från Home Assistant. Välj ett mål för att se riktning och avstånd fågelvägen eller öppna det i kartappen.
+- Sökningen använder telefonens position på begäran. Den ändrar inte bilens läge eller körjournal. Kräver Platstips 1.0.2 och Bilväljarens HA-integration 1.3.123.
+- Klockan, urtavlan och Dagskolls HA-tillägg följer den gemensamma versionen utan funktionsändringar.
+
 ## 1.0.202
 
 - Dagskoll visar när Home Assistant bedömer att bilens senaste position ligger i en parkeringszon. En zon i närheten visas som en möjlig parkering. Även städer med parkering längs kantsten ingår.
