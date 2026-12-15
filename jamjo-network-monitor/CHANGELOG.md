@@ -1,3 +1,9 @@
+## 1.0.201
+
+- I Bil kan du slå av och på P utan att förlora den laddade parkeringskartan. Redan hämtade städer visas direkt, även efter ett avbrott. Telefonen hämtar upp till fyra städer samtidigt och visar **På · laddar** medan den väntar på att kunna visa parkeringar.
+- Vid avbruten hämtning loggas bara antalet hämtade och väntade städer samt tiden. Kartfel loggas utan stadsnycklar.
+- Telefon, klockapp och urtavla får samma versionsnummer. Dagskolls HA-tillägg är funktionellt oförändrat.
+
 ## 1.0.200
 
 - Fonder på Idag visar nu OMXSB Cap GIs kursförändring sedan föregående stängning (till exempel +0,42 %, grön eller röd) tillsammans med kursen och klockslaget.
