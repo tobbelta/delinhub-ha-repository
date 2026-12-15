@@ -1,3 +1,9 @@
+## 1.0.204
+
+- Målservice bortser från gamla officiella curlingresultat när spelschemat bekräftar lag, klass, match och datum. Oklara uppgifter och pågående matcher kontrolleras fortfarande.
+- När HockeyAllsvenskan inte svarar visar Målservice fortsatt att uppgifter saknas. Under väntan på nästa försök loggas oförändrade fel som information. Nya misslyckade anrop och försämrad täckning rapporteras fortfarande.
+- Uppdateringen gäller enbart HA-tillägget.
+
 ## 1.0.203
 
 - Med **Nära mig** kan telefonen hämta tips om utflykter, evenemang, matställen, butiker och mackar från Home Assistant. Välj ett mål för att se riktning och avstånd fågelvägen eller öppna det i kartappen.
