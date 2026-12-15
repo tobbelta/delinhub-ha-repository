@@ -1,3 +1,10 @@
+## 1.0.199
+
+- Fonder på Idag visar nu senaste kursen för OMXSB Cap GI (OMX Stockholm Benchmark Cap GI) i stället för portföljens kursändring. Fondvärdet i kronor ligger kvar. Kursen kommer från den marknadsdata tillägget redan hämtar.
+- Hälsa och Pengar kan byta plats i menyn: Inställningar → Meny: Hälsa och Pengar. Den som flyttas hamnar under Mer, och ordningen sparas.
+- Trendkurvan i Hälsa är ersatt av en blodsockerkurva med tidsaxel som du kan visa över 6, 12 eller 24 timmar. Valet sparas. Hälsotrender (GMI, insulin, steg) är oförändrade.
+- Telefon, klockapp och urtavla får samma versionsnummer. Dagskolls HA-tillägg är funktionellt oförändrat.
+
 ## 1.0.198
 
 - Parkeringskartan i Bil loggar nu hur kartorna hämtas och ritas (antal städer, ytor och linjer, aldrig positioner), så att en karta som inte syns går att felsöka. Ett oväntat fel vid hämtningen raderar inte längre det som redan är ritat.
