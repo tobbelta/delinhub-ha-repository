@@ -1,3 +1,9 @@
+## 1.0.202
+
+- Dagskoll visar när Home Assistant bedömer att bilens senaste position ligger i en parkeringszon. En zon i närheten visas som en möjlig parkering. Även städer med parkering längs kantsten ingår.
+- **Jag har parkerat** kan hämta ett aktuellt besked från Home Assistant även när ett äldre kort från stereon finns kvar. Ett äldre svar får inte ersätta en nyare parkering.
+- Telefon, klockapp och urtavla får samma versionsnummer. Dagskolls HA-tillägg är funktionellt oförändrat. Zonbedömningen görs i Bilväljarens HA-integration 1.3.122.
+
 ## 1.0.201
 
 - I Bil kan du slå av och på P utan att förlora den laddade parkeringskartan. Redan hämtade städer visas direkt, även efter ett avbrott. Telefonen hämtar upp till fyra städer samtidigt och visar **På · laddar** medan den väntar på att kunna visa parkeringar.
