@@ -1,3 +1,9 @@
+## 1.0.200
+
+- Fonder på Idag visar nu OMXSB Cap GIs kursförändring sedan föregående stängning (till exempel +0,42 %, grön eller röd) tillsammans med kursen och klockslaget.
+- Pengar ligger nu i menyraden och Hälsa under Mer. Under Inställningar → Meny: Hälsa och Pengar kan du byta tillbaka.
+- Telefon, klockapp och urtavla får samma versionsnummer. Dagskolls HA-tillägg är funktionellt oförändrat.
+
 ## 1.0.199
 
 - Fonder på Idag visar nu senaste kursen för OMXSB Cap GI (OMX Stockholm Benchmark Cap GI) i stället för portföljens kursändring. Fondvärdet i kronor ligger kvar. Kursen kommer från den marknadsdata tillägget redan hämtar.
