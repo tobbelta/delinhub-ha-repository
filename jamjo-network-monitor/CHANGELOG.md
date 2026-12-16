@@ -1,3 +1,9 @@
+## 1.0.208
+
+- Dagskoll hämtar publicerade versioner för telefonen, klockan och urtavlan vid start och varje timme. **Releasekontroll** visar när hämtningen senast lyckades.
+- Om någon paketuppgift saknas eller är felaktig behålls den senaste kompletta utgåvan. Enheternas egna versionsuppgifter visas separat.
+- Telefonen, klockan och urtavlan följer med till version 1.1.10.208.
+
 ## 1.0.207
 
 - **Nära mig** på telefonen visar en karta med numrerade träffar. Tryck på en markör eller välj **Markera på kartan** i listan. **Visa alla** tar dig tillbaka till översikten.

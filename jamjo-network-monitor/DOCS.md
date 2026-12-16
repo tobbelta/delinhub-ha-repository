@@ -1,5 +1,25 @@
 # Dagskoll
 
+## Publicerade appversioner
+
+I `sensor.delin_hub_uppdrag` anger attributet `versions` vad som har publicerats
+för telefonen, klockan och urtavlan. Telefonens rapport om installerade och
+observerade paket hålls separat. Vilken urtavla som visas på handleden kan
+inte avgöras av en installerad paketversion.
+
+Jobbet **Publicerade appversioner** hämtar `android/latest.json` efter start
+och sedan varje timme. Alla tre paketen måste höra till samma publicering.
+Vid fel behålls föregående värden och tidpunkten för senaste lyckade hämtning
+i `Releasekontroll`. Jobbet ingår från version 1.0.208.
+
+För en separat kontroll med befintliga HA-uppgifter i miljön, kör
+`python scripts/installation_manifest.py --sync-releases` från projektroten.
+Det jämför med uppdateringskanalen och skickar endast de tre publicerade
+versionsfälten om de behöver ändras. Kommandot läser tillbaka resultatet
+och lämnar `Installationskontroll` och enheternas rapporter orörda.
+Det fungerar även med 1.0.207. Bilstereon har en separat uppdateringskanal
+i `android/bilvaljaren.json` och följer ett eget versionsnummer.
+
 ## Målservice från 1.0.79
 
 Allsvenskans egen matchkälla kompletterar SVT Text med kommande avsparkar
