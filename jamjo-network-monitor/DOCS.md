@@ -1,5 +1,25 @@
 # Dagskoll
 
+## Arkivbevakning och kommande TV-sport
+
+Upptäck kontrollerar arkivsökningarna varje vecka. För varje fråga jämförs
+antalet unika poster med Riksarkivets totalantal före ortsfiltret. Vid
+överlapp mellan sidor kompletteras sökningen i en annan sorteringsordning.
+Varje plats får högst 40 sidor per körning, med högst 1 000 poster per sida.
+Gränsen ger begränsad täckning. Källfel och uteblivna sidor redovisas som
+fel och kan prövas igen innan nästa vecka. Vid uppgraderingen utökas
+bevakningen när en fullständig sökning lyckas. Tidigare fynd finns kvar.
+
+I historikavsnitten under `sensor.dagskoll_explore` visar `scanned` summan
+av de unika träffarna per sökning. En arkivpost kan finnas i flera sökningar.
+`pages` räknar hämtningar och `failed_queries` anger antalet felande sökningar.
+
+Sport på TV kommande hämtar fyra ligatablåer var tredje timme. I
+`sensor.jamjo_sport_pa_tv_kommande` anger `empty_pages` vilka ligasidor
+som uttryckligen har en tom tablå. `failed_pages` anger vilka som inte gick
+att läsa helt. Om läsfel lämnar veckan utan användbara sändningar behålls
+den föregående tablån och uppdraget visar fel.
+
 ## Publicerade appversioner
 
 I `sensor.delin_hub_uppdrag` anger attributet `versions` vad som har publicerats

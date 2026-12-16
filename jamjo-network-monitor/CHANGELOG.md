@@ -1,3 +1,9 @@
+## 1.0.209
+
+- **Upptäck** följer Riksarkivets resultatsidor och kontrollerar att alla unika poster har kommit med. Vid överlapp kompletteras sökningen med annan sortering. Äldre arkivposter som hittas vid uppgraderingen markeras inte som nya fynd.
+- **Sport på TV kommande** skiljer bekräftat tomma ligatablåer från läsfel. Giltiga sändningar från andra ligor finns kvar även när en serie saknar sändningar.
+- Telefonen, klockan och urtavlan följer med till version 1.1.10.209.
+
 ## 1.0.208
 
 - Dagskoll hämtar publicerade versioner för telefonen, klockan och urtavlan vid start och varje timme. **Releasekontroll** visar när hämtningen senast lyckades.
