@@ -1,3 +1,15 @@
+## 1.0.207
+
+- **Nära mig** på telefonen visar en karta med numrerade träffar. Tryck på en markör eller välj **Markera på kartan** i listan. **Visa alla** tar dig tillbaka till översikten.
+- **Mataffärer** söker livsmedelsbutiker. **Butiker** har kvar sitt bredare urval. Den nya kategorin kräver Bilväljaren 1.3.129 och Platstips 1.4.0 i Home Assistant.
+- Klockan, urtavlan och Dagskolls HA-tillägg följer versionsnumret.
+
+## 1.0.206
+
+- Under **Inställningar → Aviseringar** kan du välja notiser och vibrationer för telefonen och klockan var för sig. Oförändrade val behåller telefonens befintliga spegling.
+- I **Historik** kan du söka bland de 500 senaste posterna och filtrera på enhet och vibrationer. Tysta uppdateringar av glukos- och matchkort summeras per timme.
+- Öppna den uppdaterade klockappen och tillåt aviseringar för att ta emot notiser direkt på klockan. Urtavlan följer versionsnumret. Ingen ändring av Home Assistants funktioner krävs.
+
 ## 1.0.204
 
 - Målservice bortser från gamla officiella curlingresultat när spelschemat bekräftar lag, klass, match och datum. Oklara uppgifter och pågående matcher kontrolleras fortfarande.
