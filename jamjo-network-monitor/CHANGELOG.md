@@ -1,3 +1,10 @@
+## 1.0.211
+
+- **Hemscheman** öppnas direkt i Dagskoll via kalendern under Hemma eller via Inställningar. HA-administratörer med Hemscheman installerat kan söka, ändra tider och veckodagar och se vilka uppgifter som hämtas från respektive källa.
+- Appen kontrollerar sparade tider mot Pi:n eller Home Assistant. Den varnar om schemat hunnit ändras. Inventerade tider markeras separat.
+- Platsväljaren under Hemma, sammanfattningen på startsidan och inställningarna har fått tydligare utformning på små skärmar och med större text.
+- Telefon, klocka och urtavla får version 1.1.10.211. Ingen funktion i HA-tillägget ändras.
+
 ## 1.0.210
 
 - **Jag har parkerat** sparar en gemensam markering i Home Assistant. Den visas på telefonen och på stereon även efter en omstart. Avsluta parkeringen själv eller kör iväg för att ta bort markeringen. Kräver Bilväljaren 1.3.132 i HA och Qashqai Auto 0.3.132 för stöd på stereon.
