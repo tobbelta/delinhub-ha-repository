@@ -1,3 +1,8 @@
+## 1.0.210
+
+- **Jag har parkerat** sparar en gemensam markering i Home Assistant. Den visas på telefonen och på stereon även efter en omstart. Avsluta parkeringen själv eller kör iväg för att ta bort markeringen. Kräver Bilväljaren 1.3.132 i HA och Qashqai Auto 0.3.132 för stöd på stereon.
+- **Visa senaste platsen** hämtar zoninformation utan att starta om parkeringen eller förnya en biljett.
+
 ## 1.0.209
 
 - **Upptäck** följer Riksarkivets resultatsidor och kontrollerar att alla unika poster har kommit med. Vid överlapp kompletteras sökningen med annan sortering. Äldre arkivposter som hittas vid uppgraderingen markeras inte som nya fynd.
