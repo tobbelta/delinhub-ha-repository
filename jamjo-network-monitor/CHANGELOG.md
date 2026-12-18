@@ -1,3 +1,8 @@
+## 1.0.212
+
+- **Fonder** låter dig spara belopp och datum innan du fått köpkursen. Tryck på pennan vid det väntande köpet och fyll i köpkursen så räknas andelarna ut. Du kan också ange fondbolagets exakta antal.
+- Telefon, klocka och urtavla får version 1.1.10.212. Ändringen gäller telefonens fondvy. HA-tilläggets funktioner är oförändrade.
+
 ## 1.0.211
 
 - **Hemscheman** öppnas direkt i Dagskoll via kalendern under Hemma eller via Inställningar. HA-administratörer med Hemscheman installerat kan söka, ändra tider och veckodagar och se vilka uppgifter som hämtas från respektive källa.
