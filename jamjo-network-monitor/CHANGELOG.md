@@ -1,3 +1,8 @@
+## 1.0.213
+
+- **Hemma → Nygatan** visar temperaturen i köket, luftfuktigheten och mätarens batterinivå när aktuella värden finns i Home Assistant. Utomhusprognosen visas separat.
+- Telefon, klocka och urtavla får version 1.1.10.213. Ändringen gäller telefonen. HA-tilläggets funktioner är oförändrade.
+
 ## 1.0.212
 
 - **Fonder** låter dig spara belopp och datum innan du fått köpkursen. Tryck på pennan vid det väntande köpet och fyll i köpkursen så räknas andelarna ut. Du kan också ange fondbolagets exakta antal.
