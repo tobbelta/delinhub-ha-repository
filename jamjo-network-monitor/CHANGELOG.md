@@ -1,3 +1,8 @@
+## 1.0.214
+
+- **Hemma → Nygatan** visar samma närvaro som Home Assistant för de boende. En färsk bekräftelse från Pi:n visas som **Hemma**. Utan bekräftelse visas **Inte bekräftad**. Övriga besökare finns kvar i Wi-Fi-listan.
+- Telefon, klocka och urtavla får version 1.1.10.214. Ändringen gäller telefonen. HA-tilläggets funktioner är oförändrade.
+
 ## 1.0.213
 
 - **Hemma → Nygatan** visar temperaturen i köket, luftfuktigheten och mätarens batterinivå när aktuella värden finns i Home Assistant. Utomhusprognosen visas separat.
