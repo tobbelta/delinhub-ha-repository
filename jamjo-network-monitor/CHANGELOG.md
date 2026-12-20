@@ -1,3 +1,9 @@
+## 1.0.215
+
+- **Hemma → Nygatan → Belysning** använder de lokala reglagen i Home Assistant för elva lampor och uttag. Hallen behåller sin tidigare koppling. Leos rum visas fortfarande utan styrning.
+- **Allt på** och **Allt av** skickar kommandon i mindre grupper. Appen läser tillbaka lampans läge efter en ändring och visar om någon lampa saknar kontakt.
+- Telefon, klocka och urtavla får version 1.1.10.215. Ändringen gäller telefonen. HA-tilläggets funktioner är oförändrade.
+
 ## 1.0.214
 
 - **Hemma → Nygatan** visar samma närvaro som Home Assistant för de boende. En färsk bekräftelse från Pi:n visas som **Hemma**. Utan bekräftelse visas **Inte bekräftad**. Övriga besökare finns kvar i Wi-Fi-listan.
