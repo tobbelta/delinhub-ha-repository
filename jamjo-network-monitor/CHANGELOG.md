@@ -1,3 +1,9 @@
+## 2.0.1
+
+- Telefonen skiljer på att färdigställa ett väntande fondköp och att redigera en färdig transaktion. HA kontrollerar villkoret medan posten är låst.
+- Fondkoll kan se att HA redan kvitterat ett köp även om det tagits bort i telefonen. Uppdatera först `jamjo_funds` till 1.0.8, sedan Fondkoll till 0.5.1 och telefonen till 2.0.1.
+- Nygatans Wi-Fi kan läsas via Pi:n utan att HA behöver göra egna SmartThings-anrop. Se [guiden för mätningen](../../nygatan-node/wifi/README.md).
+
 ## 2.0.0
 
 - Telefon, klocka, urtavla och HA-tillägg delar nu versionsnummer. Den första utgåvan i serien har Android-kod 10216. HA godtar övergången från 215 och avvisar äldre eller blandade utgåvor.
