@@ -1,3 +1,7 @@
+# 0.3.2
+
+- En tidsgräns gäller redan före inloggning. Tillfälliga fillås i Windows ger ett begränsat omförsök när budgeten sparas.
+
 # 0.3.1
 
 - Använder Supervisors aktuella app_config-metadata med oförändrad /config-monteringsplats och rättigheter. Konto, modell, budget och användningshistorik bevaras.
