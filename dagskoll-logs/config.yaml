@@ -1,7 +1,7 @@
-name: Dagskoll Logg
-version: "0.3.7"
+name: SigNoz loggbrygga
+version: "0.4.3"
 slug: dagskoll_logs
-description: Samlad lokal driftlogg för Dagskoll, Home Assistant och nätverket
+description: Insamling, kö och behörig loggläsning för Home Assistant och SigNoz
 url: https://github.com/tobbelta/delinhub
 arch: [amd64, aarch64]
 image: ghcr.io/tobbelta/dagskoll-logs
@@ -12,7 +12,7 @@ backup: cold
 ingress: true
 ingress_port: 8097
 panel_icon: mdi:text-box-search-outline
-panel_title: Dagskoll Logg
+panel_title: Logg och granskning
 panel_admin: true
 homeassistant_api: true
 hassio_api: true
@@ -35,6 +35,7 @@ options:
     - bilstereo
   ingest_tokens: []
   viewer_token: ""
+  gateway_token: ""
   admin_token: ""
   collectors:
     supervisor_enabled: true
@@ -51,6 +52,7 @@ schema:
     - source: match(^[a-zA-Z0-9][a-zA-Z0-9._-]{0,63}$)
       token: password
   viewer_token: password
+  gateway_token: password?
   admin_token: password
   collectors:
     supervisor_enabled: bool

@@ -1,3 +1,38 @@
+## 0.4.3
+
+- Loggbryggan kvitterar lagrade rader efter att skrivningen har lyckats. En ogiltig rad stoppar inte resten av leveransen.
+- Läsningar visar luckor och fortsättningsmarkör. Efter avbrott behålls väntetiden tills journalen eller SSH-strömmen återhämtat sig.
+- HA-reläet kräver administratör för inskickade loggar. Kontrollera klientkonton och SigNoz-konfiguration före installation.
+
+## 0.4.2
+
+- Tillfälliga läsfel för sparade positioner och överlapp försöks om i samma lästråd. Bryggan hämtar inga nya rader innan den sparade positionen har kontrollerats.
+- En position per källa sparas i det befintliga kvittensregistret. Även vid avbrott under första läsningen kan bryggan återanvända samma händelse-id när startfönstret förskjuts och JSON-filer saknas.
+- Nyckelmarkörer känns igen även på överlånga rader och över läsgränser i journal och SSH. Journalens maskering överlever avbruten läsning och förlorad startmarkör. En omspelad storleksvarning får samma id.
+- Vid uppgradering kan även en position från 0.4.1 med en överlång rad läsas vidare utan att börja om från slutet av journalen.
+
+## 0.4.1
+
+- Hämtar journalen i korta anrop med sparad läsposition. Högst två journalanrop får vara aktiva samtidigt. Bryggan håller inga väntande journalströmmar öppna.
+- Vid hög belastning läses flera sidor i följd. Manuella stopp, omstarter och fel vid lagring ska inte flytta markören förbi en okvitterad rad.
+- Kända läsanrop från bryggan i Supervisors egen informationslogg räknas separat. Nya EMFILE-fel vid väntan på journalen får felnivå. Tidigare loggar lämnas orörda.
+
+## 0.4.0
+
+- En avbruten Supervisor-ström väntar 15, 30, 60 sekunder och därefter som längst 15 minuter mellan försöken. HTTP-rubriker, gammal historik och eftersläpande livstecken räknas inte som återhämtning.
+- Granskningen begränsar varje källas sökning till löpnumren i tidsfönstret. Status läser ett eget skrivskyddat ögonblick av registret.
+- SigNoz loggbrygga behåller tidigare adress, behörigheter, insamlare och granskningsvyer. Direktläget tar bort det lokala dokumentet först efter verifierad återläsning. Befintlig historik ligger kvar under ordinarie gallring.
+
+## 0.3.9
+
+- När Supervisor bekräftar att ett tillägg med manuell start är stoppat pausas logginsamlingen för det. Det visas som **Stoppat tillägg** och insamlingen återupptas automatiskt vid nästa kontroll efter start.
+- Fel vid kontrollen och läsfel från aktiva loggströmmar syns fortfarande. Historik och sparade läspositioner behålls.
+
+## 0.3.8
+
+- När en loggström från Home Assistant öppnas igen jämförs de senaste 400 raderna i ordning. Om den sista raden också förekommer tidigare i historiken kunde gamla fel annars registreras på nytt ungefär var 66:e sekund.
+- Nya identiska rader efter det matchade avsnittet sparas var för sig. Vid avbrott sparas även rader som inte säkert kunnat matchas. Tidigare historik, sparade läspositioner och SSH-insamlingen behålls.
+
 ## 0.3.7
 
 - Loggen räckte bara 4,5 dagar: cirka 480 000 poster kom in per dygn och radgränsen på 2 miljoner gallrade de äldsta oavsett källa, så telefonens och bilens loggar trycktes ut av Home Assistants rutinuppdateringar.

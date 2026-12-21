@@ -1,4 +1,38 @@
-# Dagskoll Logg
+# SigNoz loggbrygga
+
+## Direktläge och uppgradering från Dagskoll Logg
+
+Behåll tilläggets slug, data, SSH-konfiguration och alla klientnycklar.
+Säkerhetskopiera båda tilläggen och lokal källkod krypterat utanför HA.
+Installera bryggan först utan `gateway_token`. Kontrollera insamlare och
+granskning. Förbered sedan SigNoz 0.2.0 med en separat slumpad nyckel.
+Kontrollera att speglingen har stannat och att leveransprovet i ClickHouse
+verifierat 30 dygn. Aktivera samma nyckel i bryggan och starta om den.
+Tilläggens interna nät används. Exponera ingen ny port på värden.
+
+Bryggan tar över efter det sista speglade löpnumret. `/v1/status` visar
+`delivery.mode`, `cutoff`, `queued`, `queued_bytes`, `last_verified_seq` och
+`error`. Nya dokument ligger i den beständiga kön tills identitet,
+mottagningstid och krypterat innehåll har verifierats. Därefter återstår
+bara sök- och kvittensuppgifter lokalt. Vid full kö får nya batcher 503.
+Maximalt 50 000 händelser och 64 MiB ryms i kön. Vid lägre konfigurerade
+gränser får kön högst använda hälften av radgränsen och en fjärdedel av
+storleksgränsen. Ålder och indextryck får aldrig gallra okvitterade poster.
+
+Befintliga dokument före bytet är läsbara med samma API tills de gallras.
+I direktläge stöds 1–30 dagar i bryggans index. SigNoz sparar nya rader
+i 30 dygn. Behörig textsökning får ett sidnummer i `next_before` även
+vid en tom sida om `partial` är sant. Fortsätt tills markören saknas.
+
+Vid avbrott ska SigNoz återställas med sin ursprungliga data och konfiguration.
+Behåll bryggans katalog, i synnerhet `review-cursor.key` som skyddar både
+granskningsmarkörer och krypteringsnyckeln, samt `events.sqlite3` och WAL.
+En borttagen nyckel kan göra historiken oläsbar. Efter första kvitterade
+leverans kan en äldre version av Dagskoll Logg inte läsa nya rader.
+Återställ då båda tilläggen från en gemensam säkerhetskopia vid behov.
+Säkra först allt som tillkommit efter kopian. Avinstallera inget.
+
+## Lokal lagring och äldre versioner
 
 Loggtjänsten placeras på Dell med Home Assistant OS: SSD, 16 GB RAM och gott
 om ledigt utrymme passar bättre för kontinuerlig loggskrivning än Pi:s SD-kort.
@@ -75,13 +109,54 @@ att övervaka. Telefonens, klockans och webbklientens mottagningstid bevaras
 vid loggtjänstens omstart. Strömmande SSH-/HA-källor har separat
 anslutningsstatus och kan visas som återanslutande eller frånkopplade.
 
+**Stoppat tillägg** betyder att Supervisor rapporterar både manuell start
+och stoppat läge. Insamlingen återupptas automatiskt när en kontroll visar
+att tillägget har startat. Kontrollen görs normalt var 30:e sekund.
+
 Från 0.3.7 sparas inte rutinmässiga uppdateringar från Home Assistant som egna
 poster: sensorvärden och ändrade attribut utan att något blivit otillgängligt,
 tillkommit eller försvunnit. De räknas i stället i `ha.state_updates` en gång
 i timmen per domän. Ändrade lägen för annat än sensorer, otillgänglighet,
 automationer, tjänsteanrop och alla andra händelsetyper sparas som förut.
-En tyst loggström som öppnas igen efter vilan uppdaterar bara källans status;
-övergångar till och från fel sparas som poster.
+En tyst källa uppdaterar bara sin status. Övergångar till och från fel sparas som poster.
+
+## Journalen från 0.4.1
+
+Värden, HA-tjänsterna och tilläggen läses genom Supervisors ändliga logganrop.
+Högst två sådana anrop pågår samtidigt. Nya rader hämtas normalt var femte
+sekund. Intervallet ökar stegvis vid inaktivitet, som längst till
+`poll_seconds` eller 30 sekunder. Apparnas leveranser, HA-händelser över
+WebSocket och SSH-insamlingen har kvar sina tidigare vägar.
+
+Första hämtningen jämför upp till 400 journalposter med tidigare sparade
+fingeravtryck. Därefter används Supervisors `X-First-Cursor` och HTTP-fältet
+`Range`. Journalens offset räknar poster även när en post upptar flera
+textrader. Spara hela tilläggets privata data, inklusive `events.sqlite3`,
+`journal-position-*.json` och `cursor-*.json`. Markörerna innehåller tekniska
+identifierare och kontrollsummor. De ska inte kopieras till loggar eller Git.
+
+Från 0.4.2 har varje journalkälla en position i tabellen `journal_positions`
+i det befintliga kvittensregistret. Vid första start importeras giltiga positioner
+från 0.4.1. Därefter har SQLite företräde. Före första kvittensen sparas
+startmarkören och de tidigare kontrollsummor som behövs för att känna igen
+överlapp. Efter en godkänd sida sparas den nya läspositionen. Inga loggtexter
+lagras i den tabellen.
+
+Tillfälliga läsfel vid start rapporteras som `checkpoint` och försöks om med
+ökande väntetid. Om en nyckelmarkör ligger på en överlång rad hoppas raden
+fortfarande över, men maskeringen av följande rader bevaras. En förlorad
+markör medan en nyckel kan ha varit öppen medför fortsatt maskering fram
+till nästa slutmarkör. Kontrollera källan vid en lång rad maskerade händelser.
+
+`/v1/status` och vyn i HA visar journalstatus. `journal.sources` avser aktiva
+källor och `positioned_sources` de som fått en markör. `stored_positions`
+räknar alla källor med SQLite-position, även tidigare aktiva källor.
+Helt tomma källor kan sakna markör. `peak_active` visar högsta antalet samtidiga läsningar.
+`own_reads` räknar informationsrader om bryggans egna läsanrop. `errors`
+och `position_resets` ska normalt vara noll. Räknarna gäller sedan start.
+Om journalen har roterat bort en nödvändig position försöker bryggan hitta
+överlapp igen och varnar med `collector.journal_position_reset`. Granska
+i så fall tidsintervallet direkt. Bortgallrade rader kan inte återskapas.
 
 ## Inställningar
 
