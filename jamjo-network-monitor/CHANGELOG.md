@@ -1,3 +1,10 @@
+## 2.0.0
+
+- Telefon, klocka, urtavla och HA-tillägg delar nu versionsnummer. Den första utgåvan i serien har Android-kod 10216. HA godtar övergången från 215 och avvisar äldre eller blandade utgåvor.
+- Telefonen behåller belysning, köksklimat och bekräftad närvaro på Nygatan. Efter ett kontobyte kasseras sena Wi-Fi-svar.
+- Klockan hanterar avbrutna hämtningar och avslutade larm. Telefonen uppdaterar parkeringsregler när nästa ändring träder i kraft.
+- Kontrollera administratörsbehörigheten för skyddade HA-anrop och loggreläet vid uppgradering.
+
 ## 1.0.215
 
 - **Hemma → Nygatan → Belysning** använder de lokala reglagen i Home Assistant för elva lampor och uttag. Hallen behåller sin tidigare koppling. Leos rum visas fortfarande utan styrning.
