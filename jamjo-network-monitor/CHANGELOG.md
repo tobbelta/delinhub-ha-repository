@@ -1,3 +1,8 @@
+## 2.0.5
+
+- I alfan för Resesällskap går det att koppla stereons profiler och bilder till befintliga besökare i Jämjö och på Nygatan. Telefonen och HA visar bekräftat sällskap och telefonträffar var för sig.
+- Kräver uppdaterad Wi-Fi-integration, besökskort och Bilväljaren i HA. Delning väljs på stereon. Android-koden är 10221.
+
 ## 2.0.4
 
 - Telefonen, klockan, urtavlan och HA-tillägget följer Qashqai Autos nya version med diagnostik för Resesällskap. Android-koden är 10220.
