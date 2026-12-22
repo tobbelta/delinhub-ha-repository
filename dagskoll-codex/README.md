@@ -118,11 +118,17 @@ Raw CLI stderr, prompts, answers, context contents and credentials are not logge
 
 ## Explicit read-only context profiles
 
-`metadata.context_profile` is a fixed allowlist: `none` for ordinary jobs,
-`dagskoll_status` for bounded status explanations, and `assist_snapshot` for the
-existing explicitly requested home snapshot. It never accepts entity IDs, URLs,
-tool names or general HA commands from the model. News and quotes keep their
-existing behavior and receive no home context.
+The bridge accepts only the following values for `metadata.context_profile`.
+The model cannot supply entity IDs, URLs, tool names or general HA commands.
+News and quotes receive no home context.
+
+| Profile | Request | Source |
+|---|---|---|
+| `none` | Ordinary jobs | No HA context |
+| `dagskoll_status` | `task="diagnostics"` | Previously observed Dagskoll status |
+| `assist_snapshot` | `homeassistant_context=true` | `homeassistant__GetLiveContext` |
+| `log_snapshot` | `task="logs"` | `SearchLogs` |
+| `log_review` | `task="logs"` | `LogReviewOverview` |
 
 ### Dagskoll status questions
 
@@ -150,6 +156,16 @@ changed context invalidates the result. Cache, questions and answers are not
 written by this manager or included in operational metrics. The result sensor
 is published without MQTT retain; HA may still record entity state under its
 normal recorder/access rules. No diagnostic polling starts AI automatically.
+
+### Individual log questions
+
+The `log_snapshot` profile takes a question of 1–400 characters in `input`.
+Optional `metadata.log_query` fields are `source`, `minimum_level`, `text`, `since`,
+`until`, `limit` and `before`. Use timestamps with a time zone. The default window
+is 24 hours and the maximum is 31 days. The default limit is 30 events and the
+maximum is 50. The bridge validates the read-only response before reserving
+an AI start. It accepts an answer of at most 2,400 characters and at most
+12 evidence IDs, each from the events actually returned.
 
 ### Balanced log reviews
 
@@ -222,10 +238,12 @@ call itself, cannot actuate HA and never receives the Supervisor token. No
 snapshot is written to disk or logs. The model's answer may describe home state
 as requested by the caller.
 
-Total caller wait for MCP is limited to ten seconds, including both RPCs. At
-most one private daemon reader can remain after timeout; late results are
-discarded and further context reads fail before AI reservation while it is
-still active. Socket timeouts remain five seconds. No late snapshot is reused.
+Total caller wait for both MCP requests is ten seconds for `assist_snapshot`
+and `log_snapshot`, and fifteen seconds for `log_review`. Socket timeouts are
+five seconds except for the review tool call, which allows ten seconds.
+At most one private daemon reader can remain after a timeout. The bridge
+discards late results and rejects further context reads before AI reservation
+while that reader is still active.
 
 All workers leave the controlled Home Assistant MCP server explicitly disabled.
 News, quotes and ordinary requests do not fetch HA context. Unexpected MCP
