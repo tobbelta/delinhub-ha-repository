@@ -1,6 +1,6 @@
-# Dagskoll Codex
+# Organizer Codex
 
-Runs Codex CLI with ChatGPT subscription authentication for Dagskoll analysis.
+Runs Codex CLI with ChatGPT subscription authentication for Organizer analysis.
 Requires a compatible ChatGPT account with available Codex usage.
 
 The image is built and tested on GitHub for ARM64 and AMD64. Home Assistant only
@@ -8,9 +8,9 @@ downloads the ready image. Do not install the old 0.1.0 local-build prototype.
 
 ## Setup
 
-1. Install this app from the Dagskoll repository.
+1. In Home Assistant, install **Organizer Codex** from the same repository as **Organizer**.
 2. Set a long random `access_token`. This protects the internal bridge; it is not
-   an OpenAI API key. Store the same value in Dagskoll's bridge configuration.
+   an OpenAI API key. Store the same value in Organizer's bridge configuration.
 3. Start the app and open its log. Follow the ChatGPT device-code login link.
 4. Complete login using the ChatGPT account with the subscription. Enable device
    code login in account security settings if necessary.
@@ -25,7 +25,7 @@ seconds, then returns an uncharged `busy` response. Ordinary execution times out
 after three minutes; explicit HA-context jobs use 170 seconds after fetching
 context. There is no fallback to paid OpenAI API requests. The bridge
 listens on internal port 8787 with no host port exposed. Installing it alone
-does not switch Dagskoll's provider.
+does not switch Organizer's provider.
 
 The default model is `gpt-6-luna` with `reasoning_effort: low`. Model access and
 supported reasoning levels must be verified with the actual account; `medium`
@@ -41,7 +41,7 @@ last explicit manual allowance reset. Actual daily history always counts all
 attempts, including errors, timeouts and interrupted runs. A news refresh may use several AI runs; it is
 not counted as one refresh. Authentication failures, invalid input and rejected
 busy/paused requests do not use a start. The three-hour news schedule is set in
-Dagskoll separately.
+Organizer separately.
 
 The root-owned private `/config/usage-budget.json` is atomically saved and fsynced
 before every launch attempt. Limits and token counters survive restarts. After
@@ -125,12 +125,12 @@ News and quotes receive no home context.
 | Profile | Request | Source |
 |---|---|---|
 | `none` | Ordinary jobs | No HA context |
-| `dagskoll_status` | `task="diagnostics"` | Previously observed Dagskoll status |
+| `dagskoll_status` | `task="diagnostics"` | Previously observed Organizer status |
 | `assist_snapshot` | `homeassistant_context=true` | `homeassistant__GetLiveContext` |
 | `log_snapshot` | `task="logs"` | `SearchLogs` |
 | `log_review` | `task="logs"` | `LogReviewOverview` |
 
-### Dagskoll status questions
+### Organizer status questions
 
 The phone's Systemkontroll action publishes `ask_status` with a question of
 1–400 characters and its normal unique command ID. The backend's

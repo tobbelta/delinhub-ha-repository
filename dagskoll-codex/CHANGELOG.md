@@ -1,3 +1,7 @@
+# 0.3.3
+
+- Det nya visningsnamnet är Organizer Codex. Anslutning, inloggning och budget behålls.
+
 # 0.3.2
 
 - En tidsgräns gäller redan före inloggning. Tillfälliga fillås i Windows ger ett begränsat omförsök när budgeten sparas.
