@@ -1,4 +1,6 @@
-# Dagskoll
+# Organizer
+
+Från version 2.0.3 heter Dagskoll **Organizer**. Uppdatera den befintliga appen i Home Assistant. Appens ID `jamjo_network_monitor` och sensorernas ID:n är oförändrade.
 
 ## Arkivbevakning och kommande TV-sport
 

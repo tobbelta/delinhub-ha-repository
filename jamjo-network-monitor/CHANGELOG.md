@@ -1,3 +1,9 @@
+## 2.0.3
+
+- Dagskoll byter namn till Organizer i Home Assistant, på telefonen, på klockan och på urtavlan. Android-koden är 10219.
+- Den nya ikonen har en turkos ring, en vit bock och en gul punkt. Telefonen stöder också temafärgade ikoner.
+- Uppdatera den befintliga appen som vanligt. Inställningar, sensor-ID:n och historik finns kvar.
+
 ## 2.0.2
 
 - Telefonen, klockan, urtavlan och HA-tillägget följer Qashqai Autos nya version. Android-koden är 10218. Resesällskap är en lokal alfafunktion i bilstereon.

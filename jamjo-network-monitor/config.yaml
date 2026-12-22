@@ -1,8 +1,8 @@
-name: "Dagskoll"
-version: "2.0.2"
+name: "Organizer"
+version: "2.0.3"
 # Shared release number for HA, the phone, Wear and the watch face.
 slug: "jamjo_network_monitor"
-description: "Övervakning och manuellt godkända AI-åtgärder för fyra OpenWrt-puckar"
+description: "Vardagsöversikt, nätverksbevakning och AI-förslag som du godkänner manuellt"
 url: "https://developers.home-assistant.io/docs/apps"
 arch:
   - aarch64
