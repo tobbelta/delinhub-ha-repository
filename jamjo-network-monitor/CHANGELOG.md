@@ -1,3 +1,7 @@
+## 2.0.2
+
+- Telefonen, klockan, urtavlan och HA-tillägget följer Qashqai Autos nya version. Android-koden är 10218. Resesällskap är en lokal alfafunktion i bilstereon.
+
 ## 2.0.1
 
 - Telefonen skiljer på att färdigställa ett väntande fondköp och att redigera en färdig transaktion. HA kontrollerar villkoret medan posten är låst.
@@ -839,7 +843,7 @@ hälsovärden, kommandopayloads eller svarstexter ingår i dessa händelser.
 - Uppdragshistoriken skiljs från automatisk steg-/versionsrapportering. Request-ID:n har separat lagring med tids- och storleksgränser.
 - Fondregistrets skrivfel återställer minnestillståndet. Aktiv fondhantering kräver även uppdatering av Core-integrationen till 1.0.3.
 
-Rättningarna från granskningen omfattar också separata telefon- och klockuppdateringar. Se `RATTNINGAR_GRANSKNING_2026-09-08.md` i källkodsprojektet för verifiering och installationsstatus.
+Rättningarna från granskningen omfattar också separata telefon- och klockuppdateringar. Verifiering och dåvarande installationsstatus finns i Git vid `6d2aebd` i rättningsrapporten från 8 september 2026.
 
 ## 1.0.80
 
