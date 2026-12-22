@@ -1,3 +1,7 @@
+## 2.0.4
+
+- Telefonen, klockan, urtavlan och HA-tillägget följer Qashqai Autos nya version med diagnostik för Resesällskap. Android-koden är 10220.
+
 ## 2.0.3
 
 - Dagskoll byter namn till Organizer i Home Assistant, på telefonen, på klockan och på urtavlan. Android-koden är 10219.
