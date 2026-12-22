@@ -1,11 +1,11 @@
-# SigNoz loggbrygga
+# SigNoz Loggbrygga
 
 Från 0.4.0 kan SigNoz vara enda historik för nya poster. Den befintliga
 adressen och HA-integrationen behålls för telefon, klocka, bil och backend.
 I direktläge sköter bryggan insamling, säkra kvittenser, sökregister och
 åtgärder. Se [drift och återställning](DOCS.md) innan du byter läge.
 
-Gemensam lokal driftlogg på Dell för Dagskoll, Home Assistant, puckarna och Pi.
+Gemensam lokal driftlogg på Dell för Organizer, Home Assistant, puckarna och Pi.
 I Jämjö byggs och körs tillägget privat på Dell som **`local_dagskoll_logs`**.
 Den interna adressen är **`http://local-dagskoll-logs:8098`**. Öppna loggvyn
 inne i Home Assistant för sökning, filter och källornas anslutningsstatus.

@@ -1,3 +1,7 @@
+## 0.4.4
+
+- Tillägget, sidopanelen och loggvyn heter nu **SigNoz Loggbrygga**. Adresser, kö, historik och behörigheter är oförändrade.
+
 ## 0.4.3
 
 - Loggbryggan kvitterar lagrade rader efter att skrivningen har lyckats. En ogiltig rad stoppar inte resten av leveransen.

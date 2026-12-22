@@ -1,5 +1,5 @@
-name: SigNoz loggbrygga
-version: "0.4.3"
+name: SigNoz Loggbrygga
+version: "0.4.4"
 slug: dagskoll_logs
 description: Insamling, kö och behörig loggläsning för Home Assistant och SigNoz
 url: https://github.com/tobbelta/delinhub
@@ -12,7 +12,7 @@ backup: cold
 ingress: true
 ingress_port: 8097
 panel_icon: mdi:text-box-search-outline
-panel_title: Logg och granskning
+panel_title: SigNoz Loggbrygga
 panel_admin: true
 homeassistant_api: true
 hassio_api: true

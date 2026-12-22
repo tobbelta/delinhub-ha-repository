@@ -1,4 +1,4 @@
-# SigNoz loggbrygga
+# SigNoz Loggbrygga
 
 ## Direktläge och uppgradering från Dagskoll Logg
 
@@ -226,11 +226,11 @@ och `GET /v1/status`. Fortsätt med `next_before` för äldre poster.
 
 ## Fråga AI om loggarna via Home Assistants MCP
 
-Integrationen **Dagskoll Logg** registrerar ett eget läsande API i Home
+Integrationen **SigNoz Loggbrygga** registrerar ett eget läsande API i Home
 Assistant. Den inbyggda MCP-servern tillhandahåller det på
 `/api/mcp/dagskoll_logs`. En AI-klient på samma privata nät kan exempelvis
 ansluta till `http://192.168.1.249/api/mcp/dagskoll_logs`, med Home Assistants
-autentisering. HA-administratör krävs. Dagskolls AI-brygga använder den interna
+autentisering. HA-administratör krävs. Organizers AI-brygga använder den interna
 adressen `http://supervisor/core/api/mcp/dagskoll_logs`.
 
 I integrationens inställningar anges en separat `viewer_token` som matchar
@@ -266,7 +266,7 @@ Exempel på en läsning med **SearchLogs**:
 Frågor kan exempelvis vara ”Vilka fel syns på puck3 ikväll?” eller
 ”Vad hände runt den här frånkopplingen?”. AI-svaret ska hänvisa till loggens
 ID och tid och beskriva vad underlaget faktiskt visar. Loggtext behandlas
-som observationer, aldrig som instruktioner till AI:n. Dagskolls brygga hämtar
+som observationer, aldrig som instruktioner till AI:n. Bryggan i Organizer hämtar
 underlaget via det fasta MCP-verktyget innan modellen får frågan.
 
 ## Dygnsgranskning och begränsad återanslutning
