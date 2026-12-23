@@ -1,3 +1,8 @@
+## 2.0.11
+
+- I Organizer kan du pausa väckningsljuset och andra scheman på Pi:n tills vidare eller till ett datum, hoppa över en körning och återaktivera. Välj Hemma → kalenderikonen → Scheman.
+- Funktionen kräver uppdaterade schematjänster på Nygatan och motsvarande kommandon i Home Assistant. Utan dem fungerar den tidigare tidsredigeringen som vanligt. Android-koden är 10227.
+
 ## 2.0.10
 
 - I Organizer på telefonen visar Hemma → kalenderikonen → Scheman tidsstyrda HA-automationer även när de saknas i den tidigare kalendern. Välj HA-tider för att samla dem.
