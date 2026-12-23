@@ -1,3 +1,8 @@
+## 2.0.6
+
+- Fliken Personer i Organizer och HA samlar porträtt, kopplade besöksenheter, observationer på tre platser och bekräftade resor. Välj besökare för varje porträtt. Kopplingen kan tas bort utan att besökshistoriken ändras.
+- Kräver Organizer Wi-Fi 1.8.0, privat porträttkatalog, uppdaterat besökskort och panel. Bilresor kräver delning från stereon. Android-koden är 10222.
+
 ## 2.0.5
 
 - I alfan för Resesällskap går det att koppla stereons profiler och bilder till befintliga besökare i Jämjö och på Nygatan. Telefonen och HA visar bekräftat sällskap och telefonträffar var för sig.
