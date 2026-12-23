@@ -1,3 +1,8 @@
+## 2.0.10
+
+- I Organizer på telefonen visar Hemma → kalenderikonen → Scheman tidsstyrda HA-automationer även när de saknas i den tidigare kalendern. Välj HA-tider för att samla dem.
+- Tryck på ett schema för att pausa, aktivera, redigera eller ta bort hela automationen. Välj Nytt schema för att skapa en. Behörigheter och skydd för regler i HA gäller fortfarande. Android-koden är 10226.
+
 ## 2.0.9
 
 - I Organizer på telefonen kan en HA-administratör öppna Hemma → Hemscheman → Automationer. Där går det att söka, pausa och aktivera regler samt skapa, ändra och ta bort redigerbara HA-automationer.
