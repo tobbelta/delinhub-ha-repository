@@ -1,3 +1,8 @@
+## 2.0.13
+
+- Qashqai Auto kan nu visa i diagnostiken om stereon ser en telefon och vad som hindrar profilmatchning, även före en resa. De nya händelserna innehåller inga namn eller enhetsidentifierare.
+- Organizer och Home Assistant följer den gemensamma versionen. Android-koden är 10229.
+
 ## 2.0.12
 
 - Qashqai Auto börjar leta efter anslutna telefoner direkt när Resesällskap är aktivt, även när bilen står stilla. Vid rörelse kontrolleras telefonerna igen.
