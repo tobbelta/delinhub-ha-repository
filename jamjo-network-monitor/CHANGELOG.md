@@ -1,3 +1,8 @@
+## 2.0.7
+
+- Nu kan du se en ansluten telefon i bilen även när bilen står stilla och ingen resa pågår. Det gäller profiler som du valt att dela från Qashqai Auto. En sådan träff varken startar en resa eller bekräftar att personen följer med.
+- För visning utanför resor behövs Qashqai Auto 2.0.7, Organizer Wi-Fi 1.8.1 och det uppdaterade besökskortet eller telefonappen. Android-koden är 10223.
+
 ## 2.0.6
 
 - Fliken Personer i Organizer och HA samlar porträtt, kopplade besöksenheter, observationer på tre platser och bekräftade resor. Välj besökare för varje porträtt. Kopplingen kan tas bort utan att besökshistoriken ändras.
