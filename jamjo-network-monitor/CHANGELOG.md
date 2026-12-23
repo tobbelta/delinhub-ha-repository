@@ -1,3 +1,8 @@
+## 2.0.8
+
+- I telefonen sitter knappen för att koppla en besökare nu direkt under profilnamnet. Den är kvar när du rullar listan i Personer och Bilen. Dialogen lämnar plats för Androids navigeringsfält.
+- Övriga appar och HA-delar följer med i den gemensamma utgåvan. Android-koden är 10224.
+
 ## 2.0.7
 
 - Nu kan du se en ansluten telefon i bilen även när bilen står stilla och ingen resa pågår. Det gäller profiler som du valt att dela från Qashqai Auto. En sådan träff varken startar en resa eller bekräftar att personen följer med.
