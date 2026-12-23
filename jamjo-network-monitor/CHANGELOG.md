@@ -1,3 +1,8 @@
+## 2.0.12
+
+- Qashqai Auto börjar leta efter anslutna telefoner direkt när Resesällskap är aktivt, även när bilen står stilla. Vid rörelse kontrolleras telefonerna igen.
+- Organizer och Home Assistant följer den gemensamma versionen. Android-koden är 10228.
+
 ## 2.0.11
 
 - I Organizer kan du pausa väckningsljuset och andra scheman på Pi:n tills vidare eller till ett datum, hoppa över en körning och återaktivera. Välj Hemma → kalenderikonen → Scheman.
