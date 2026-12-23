@@ -1,3 +1,8 @@
+## 2.0.9
+
+- I Organizer på telefonen kan en HA-administratör öppna Hemma → Hemscheman → Automationer. Där går det att söka, pausa och aktivera regler samt skapa, ändra och ta bort redigerbara HA-automationer.
+- Scheman för andra system finns kvar på fliken Scheman. Android-koden är 10225.
+
 ## 2.0.8
 
 - I telefonen sitter knappen för att koppla en besökare nu direkt under profilnamnet. Den är kvar när du rullar listan i Personer och Bilen. Dialogen lämnar plats för Androids navigeringsfält.
