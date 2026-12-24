@@ -1,3 +1,10 @@
+## 2.0.15
+
+- Organizer jämför en automation med den senaste regeln i HA efter att behörigheten kontrollerats. Vid en upptäckt konflikt får du öppna regeln igen.
+- Personer visar när en enhet har kopplats från Wi-Fi även om besöket ännu är öppet. Nygatan visar okänd närvaro vid ett tillfälligt läsfel.
+- Urtavlan ingår i versionsöversikten. Klockan behåller väntande godkännanden när urtavlan inte går att läsa. HA behåller nyare tidsstämplade rapporter när äldre rapporter kommer senare.
+- Android-koden är 10231.
+
 ## 2.0.14
 
 - Tryck på ett porträtt under Hemma på Idag för att öppna personens uppgifter. I Organizer kan du jämföra Bilen, Nygatan, Huvudbyggnaden och Lillstugan och filtrera tidslinjen med besök och bekräftade resor.
