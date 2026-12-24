@@ -1,3 +1,9 @@
+## 2.0.14
+
+- Tryck på ett porträtt under Hemma på Idag för att öppna personens uppgifter. I Organizer kan du jämföra Bilen, Nygatan, Huvudbyggnaden och Lillstugan och filtrera tidslinjen med besök och bekräftade resor.
+- Qashqai Auto visar på startsidan vilka telefoner som känns igen och vilka personer som är bekräftade medresenärer.
+- Android-koden är 10230. Befintliga personkopplingar används.
+
 ## 2.0.13
 
 - Qashqai Auto kan nu visa i diagnostiken om stereon ser en telefon och vad som hindrar profilmatchning, även före en resa. De nya händelserna innehåller inga namn eller enhetsidentifierare.
