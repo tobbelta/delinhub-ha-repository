@@ -1,3 +1,9 @@
+## 2.0.17
+
+- De egna panelerna i Home Assistant kan få samma sidhuvud, flikar och kort som Hantera Pi. Utseendet installeras separat från apparna.
+- I Qashqai Auto kan du välja vad du vill hitta längs vägen med ett tryck på skärmen.
+- Android-koden är 10233.
+
 ## 2.0.16
 
 - På **Idag**, under **Personer** och i bilvyn visar en grön markering när en delad profil känns igen via telefonen. Manuell närvaro och en äldre telefonobservation visas separat.
