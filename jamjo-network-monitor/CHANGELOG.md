@@ -1,3 +1,9 @@
+## 2.0.16
+
+- På **Idag**, under **Personer** och i bilvyn visar en grön markering när en delad profil känns igen via telefonen. Manuell närvaro och en äldre telefonobservation visas separat.
+- Automatisk närvaro kräver Qashqai Auto 2.0.16 och Organizer Wi-Fi 1.8.2. Uppdatera även besökskortet för att se den i HA. Befintliga profilkopplingar och delningsval behålls.
+- Android-koden är 10232.
+
 ## 2.0.15
 
 - Organizer jämför en automation med den senaste regeln i HA efter att behörigheten kontrollerats. Vid en upptäckt konflikt får du öppna regeln igen.
