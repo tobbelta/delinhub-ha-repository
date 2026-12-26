@@ -1,3 +1,10 @@
+## 2.0.18
+
+- I Organizer kan du styra utebelysningen direkt på den nya bilden av Jämjö. Lillstugans Hörn och Altan vardagsrum har egna reglage. Altanslinga styr båda sidor av huset med samma uttag.
+- Samma bild finns som separat kort för Home Assistant. Tryck för att tända eller släcka och håll inne för att öppna lampans inställningar.
+- Separat i HA kan BILRESA med två knappar styra Kväll, Allt av, altanen och ett tillfälligt gångljus mellan husen.
+- Android-koden är 10234.
+
 ## 2.0.17
 
 - De egna panelerna i Home Assistant kan få samma sidhuvud, flikar och kort som Hantera Pi. Utseendet installeras separat från apparna.
