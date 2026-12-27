@@ -1,3 +1,8 @@
+## 2.0.21
+
+- I Köksfynd på telefonen och i Home Assistant kan du se begagnade kök och skåp för upp till 10 000 kr.
+- Android-koden är 10237.
+
 ## 2.0.20
 
 - Du kan ändra önskad temperatur i Lillstugan både i Organizer på telefonen och i Home Assistant.
