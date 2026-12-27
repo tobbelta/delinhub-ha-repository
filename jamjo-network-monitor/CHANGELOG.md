@@ -1,3 +1,14 @@
+## 2.0.20
+
+- Du kan ändra önskad temperatur i Lillstugan både i Organizer på telefonen och i Home Assistant.
+- Android-koden är 10236.
+
+## 2.0.19
+
+- I telefonen visar personsidan senaste besökstiden för varje plats. I tidslinjen får varje besök ett eget intervall. Första och sista Wi-Fi-observation visas när ankomst eller avslut är okänt.
+- Qashqai Auto väntar på stabil Bluetooth innan ett telefonbyte får fortsätta. Resesällskap låter bytet gå före sina extra Bluetooth-kontroller.
+- Organizer och HA-tillägget följer den gemensamma versionen. Android-koden är 10235.
+
 ## 2.0.18
 
 - I Organizer kan du styra utebelysningen direkt på den nya bilden av Jämjö. Lillstugans Hörn och Altan vardagsrum har egna reglage. Altanslinga styr båda sidor av huset med samma uttag.
