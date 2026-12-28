@@ -1,3 +1,13 @@
+## 2.0.24
+
+- Under Hemma → Stugan i Organizer och i Home Assistant visas kökstermometerns temperatur, luftfuktighet och batterinivå i Jämjös huvudbyggnad. Varje mätvärde har egen rapporttid. Värmepumpens givare visas separat.
+- Android-koden är 10240.
+
+## 2.0.23
+
+- Organizer och besökskortet i Home Assistant visar hur du delar profiler via Resor på stereons startsida. Qashqai Auto kan söka efter flera kända telefoner och visar sökstatus på startsidan.
+- Android-koden är 10239.
+
 ## 2.0.22
 
 - I Organizer på telefonen och i Home Assistant kan du se hur mycket el värmen i Lillstugan har förbrukat och hur länge den har varit på. Du kan justera priset per kWh för att uppskatta kostnaden.
