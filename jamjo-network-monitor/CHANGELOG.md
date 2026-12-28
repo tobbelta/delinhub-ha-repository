@@ -1,3 +1,8 @@
+## 2.0.25
+
+- På kartan för utebelysning kan du styra garagelampan och se om rörelsevakten vid Lillstugan känner av någon. Funktionen finns i Organizer, i Home Assistant och på plattan.
+- Android-koden är 10241.
+
 ## 2.0.24
 
 - Under Hemma → Stugan i Organizer och i Home Assistant visas kökstermometerns temperatur, luftfuktighet och batterinivå i Jämjös huvudbyggnad. Varje mätvärde har egen rapporttid. Värmepumpens givare visas separat.
