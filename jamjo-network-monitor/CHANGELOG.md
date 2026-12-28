@@ -1,3 +1,8 @@
+## 2.0.22
+
+- I Organizer på telefonen och i Home Assistant kan du se hur mycket el värmen i Lillstugan har förbrukat och hur länge den har varit på. Du kan justera priset per kWh för att uppskatta kostnaden.
+- Android-koden är 10238.
+
 ## 2.0.21
 
 - I Köksfynd på telefonen och i Home Assistant kan du se begagnade kök och skåp för upp till 10 000 kr.
