@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-30T18:00:03Z",
-  "sourceRevision": "cfaf101e4d7527dcf1a49deef77eae0fa9d1d999",
-  "release": 10248,
-  "haIntegration": "2.0.32",
+  "publishedAt": "2026-12-31T09:06:14Z",
+  "sourceRevision": "a947a3123ca8c40147cad00f62183ae5f545c44a",
+  "release": 10249,
+  "haIntegration": "2.0.33",
   "app": {
-    "versionCode": 10248,
-    "versionName": "2.0.32",
-    "downloadUrl": "https://github.com/tobbelta/delinhub-ha-repository/releases/download/bilvaljaren-2.0.32-10248/bilvaljaren.apk",
-    "sha256": "c97978e34f3c3fcb4a9afc911cd099f1c3a3eafd65d01e436e39786cee456bdf"
+    "versionCode": 10249,
+    "versionName": "2.0.33",
+    "downloadUrl": "https://github.com/tobbelta/delinhub-ha-repository/releases/download/bilvaljaren-2.0.33-10249/bilvaljaren.apk",
+    "sha256": "9d6abaa7d9e2f4b9605aaefb7a4aa70257ba42986c0c45ed5c1efb892c6425d6"
   }
 }
