@@ -1,3 +1,64 @@
+## 2.0.35
+
+- Välj **Tillåt automatiskt bilprov** i **Bil → Nu** för ett engångsprov tillsammans med stereon via Bilväljaren i HA. Du kan avbryta från telefonen. En manuell sändning lämnas i fred.
+- Organizer visar i den privata diagnostiken när du ber om att starta Organizer-signalen och när Android bekräftar sändningsstart och förnyelse. Stereons mottagning kontrolleras separat.
+- Det går att följa behörighet, saknad parkoppling, otillgänglig Bluetooth-sändning, fel, appens synlighet och varför sändningen slutade. Händelserna har fasta namn och innehåller inga signalvärden eller personuppgifter.
+- Den gemensamma Android-koden är 10251.
+
+## 2.0.34
+
+- Qashqai Auto har en provguide för parkerad bil. Två tillfälliga räknare på stereon visar träffar för adressbaserad närsökning och Organizer-signalen var för sig.
+- Om stereon tar emot en Organizer-signal som den inte kan verifiera går det att följa upp i diagnostiken. Kontrollera klockorna och kopplingen mellan telefon och stereo.
+- Den gemensamma Android-koden är 10250. Ändringarna gäller stereon. Sökgränser och anslutningar är oförändrade.
+
+## 2.0.33
+
+- I Qashqai Auto kan en redan godkänd medpassagerares telefon kännas igen även när det gått mer än en minut sedan stereon läste listan över parkopplade telefoner. Det kräver en ny, igenkännbar Bluetooth-signal och samma aktiva session.
+- Närsökningen använder signalens mättid. Fördröjda signaler från före avfärd ska inte lägga till en medpassagerare under resan.
+- Den gemensamma Android-koden är 10249. Ändringarna gäller stereon.
+
+## 2.0.32
+
+- Organizer kan visa en privat notis för en återkommande telefon utan profil. Välj profil när bilen står stilla. Kända telefoner ger ingen notis.
+- Ny tillfällig Bluetooth-signal för den lokalt kopplade telefonen. Starta den frivilligt i Bil och välj signalens profil i Qashqai Auto. Kräver stereo 2.0.32.
+- I **Bil** kan du namnge en medpassagerares telefon eller knyta den till en befintlig profil utan att göra den valbar för anslutning. Skapa nya profiler i HA under Bilväljaren. Android-koden är 10248.
+
+## 2.0.31
+
+- Jämjökartan i Organizer och HA har samma rumsindelning, platsnamn och lampfärger som iPad. Förråd och Lillasovrummet har varsin plats i utbyggnaden.
+- Tryck på ett område för att tända de släckta lamporna. När alla är tända släcker ett tryck hela gruppen.
+- Kartan visar också värmepump, pågående disk, kontaktbortfall och när uttaget för Ved eller Strålkastare rapporterar noll watt trots att det är på.
+- Android-koden är 10247.
+
+## 2.0.30
+
+- I Jämjö visar knappen Detaljer rum, altaner och gårdens platsnamn direkt på styrkartan i HA och i telefonen. Det går fortfarande att styra lamporna när namnen visas.
+- På iPad visas enbart kartan med platsnamn, tre temperaturer och tryckbara ljuspunkter. Pilen på gräset går tillbaka till översikten.
+- Android-koden är 10246.
+
+## 2.0.29
+
+- I Jämjö går det att växla mellan lampstyrning och en förstoringsbar planskiss med rum och altaner. HA och iPad visar samma skiss som telefonappen.
+- Telefonen har större reglage ordnade efter plats. P-plats, Gavel, Hörnlampa, Sovrumsdörr och Förrådslampa följer namnen på gården. Befintliga lampor, givare och automationer behåller sina ID:n.
+- Android-koden är 10245.
+
+## 2.0.28
+
+- Utekartan visar temperaturen i Lillstugan, TV-rummet och köket. Tryck på ett rum för att se luftfuktighet, batteri och när värdena rapporterades.
+- Lillstugan visar också elementets status och aktuell effekt när den är känd. Rörelse vid strålkastarna visas separat från garaget.
+- Android-koden är 10244.
+
+## 2.0.27
+
+- Groventré Lillstugan har fått en egen knapp och dimmer på utekartan i Organizer, i Home Assistant och på plattan. Garage-knappen har flyttats åt vänster. Garagets rörelsevakt och snabbvalen fungerar som tidigare.
+- Android-koden är 10243.
+
+## 2.0.26
+
+- Utekartan visar Förråd, Ved och Strålkastare i Organizer, i Home Assistant och på plattan. De två strålkastarna till höger har ett gemensamt reglage.
+- Förråd ingår i Kväll och gångljus. Ved och Strålkastare tänds var för sig och släcks också med Allt av. Altanens knappar styr nu bara de två altanlamporna.
+- Android-koden är 10242.
+
 ## 2.0.25
 
 - På kartan för utebelysning kan du styra garagelampan och se om rörelsevakten vid Lillstugan känner av någon. Funktionen finns i Organizer, i Home Assistant och på plattan.
