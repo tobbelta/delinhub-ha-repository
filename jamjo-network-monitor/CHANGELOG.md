@@ -1,3 +1,10 @@
+## 2.0.37
+
+- Se värde, trendpil och ålder i den löpande aviseringen. När livevisningen är på ger **Visa stort** en separat blodsockervy som kan öppnas på låsskärmen.
+- Lägg till **Blodsocker** i snabbpanelen och som widget från **Inställningar → Now Bar**. Aviseringen, widgeten och snabbknappen öppnar Hälsa.
+- Översikt, Hälsa och nattläget visar tydligare när uppgiften är gammal eller mättiden är okänd.
+- Den gemensamma Android-koden är 10253. Inga nya datakällor eller ändrade larmgränser.
+
 ## 2.0.36
 
 - Välj **Starta test** överst i **Bil → Nu** på den parkopplade Android-telefonen och sedan **Starta test** på stereon. Kortet visar tid, vad telefonen gör och vilka träffar stereon har fått i vart och ett av tre steg.
