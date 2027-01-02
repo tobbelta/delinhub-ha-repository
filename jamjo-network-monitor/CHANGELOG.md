@@ -1,3 +1,9 @@
+## 2.0.36
+
+- Välj **Starta test** överst i **Bil → Nu** på den parkopplade Android-telefonen och sedan **Starta test** på stereon. Kortet visar tid, vad telefonen gör och vilka träffar stereon har fått i vart och ett av tre steg.
+- Du kan avbryta, läsa resultatet i kortet och testa igen. Äldre stereor utan delrapporter visar resultatet i bilen. En pågående manuell sändning lämnas i fred.
+- Den gemensamma Android-koden är 10252.
+
 ## 2.0.35
 
 - Välj **Tillåt automatiskt bilprov** i **Bil → Nu** för ett engångsprov tillsammans med stereon via Bilväljaren i HA. Du kan avbryta från telefonen. En manuell sändning lämnas i fred.
